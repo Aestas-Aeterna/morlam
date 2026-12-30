@@ -1,22 +1,30 @@
 # Builds the desktop app for Windows and Linux when a version tag is pushed (git tag v1.0.1 && git push --tags).
+# To build an existing version again: Actions, Desktop app, Run workflow, and type its tag.
 # The files go into a draft release: nothing is public until you press Publish on github.com.
 name: Desktop app
 on:
   push: { tags: ["v*"] }
+  workflow_dispatch: { inputs: { tag: { description: "Version tag, for example v1.0.0", required: true } } }
 permissions: { contents: write }
 jobs:
   build:
-    strategy: { matrix: { include: [{ os: windows-latest, target: win }, { os: ubuntu-latest, target: linux }] } }
+    timeout-minutes: 30
+    env: { TAG: "${{ inputs.tag || github.ref_name }}" }
+    strategy: { fail-fast: false, matrix: { include: [{ os: windows-latest, target: win }, { os: ubuntu-latest, target: linux }] } }
     runs-on: ${{ matrix.os }}
     defaults: { run: { shell: bash } }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ inputs.tag || github.ref }}" }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci && npm ci --prefix desktop
       - run: npm run dist:${{ matrix.target }} --prefix desktop
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --draft --title "Morlam ${GITHUB_REF_NAME#v}" --notes-file .github/release-notes.md || true
-          [ -n "$(gh release view "$GITHUB_REF_NAME" --json body --jq .body)" ] || gh release edit "$GITHUB_REF_NAME" --notes-file .github/release-notes.md
-          gh release upload "$GITHUB_REF_NAME" desktop/release/Morlam-*.{exe,zip,AppImage,tar.gz} --clobber 2>/dev/null || for f in desktop/release/Morlam-*.exe desktop/release/Morlam-*.zip desktop/release/Morlam-*.AppImage desktop/release/Morlam-*.tar.gz; do [ -f "$f" ] && gh release upload "$GITHUB_REF_NAME" "$f" --clobber; done
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --draft --title "Morlam ${TAG#v}" --notes-file .github/release-notes.md || true
+          [ -n "$(gh release view "$TAG" --json body --jq .body)" ] || gh release edit "$TAG" --notes-file .github/release-notes.md
+          shopt -s nullglob   # each system makes only its own kinds of file
+          files=(desktop/release/Morlam-*.{exe,zip,AppImage,tar.gz})
+          [ ${#files[@]} -gt 0 ] || { echo "no app files were built"; exit 1; }
+          gh release upload "$TAG" "${files[@]}" --clobber
