@@ -1,0 +1,73 @@
+// Every instrument, one at a time, then everyone (lai yai, 132 BPM)
+// Built from modules: small functions that take settings and give back music.
+// Copy all of this into the studio and press Ctrl+Enter.
+
+setcpm(132/4)
+lai('yai')                     // lai yai: 1=A 2=C 3=D 4=E 5=G, 6 is the A an octave up
+
+// notes: one group = one beat ('1' one note, '23' two half-beat notes), _ hold, ~ rest (as in Strudel)
+const theme    = '1 _ 3 2  1 _ 5- ~  1 2 3 5  3 _ _ ~'
+const answer   = '5 _ 3 2  3 5 6 5  3 2 1 2  1 _ _ ~'
+const bassline = '1 ~ ~ 1  ~ ~ 1 ~'
+
+// ── modules ──
+
+// the pulse of an Isan band: ching, with the long drum (klong) under it when wanted
+function pulse(withKlong = false) {
+  return withKlong ? stack(ching.groove('chingchap'), klong.groove('basic').fill(4)) : ching.groove('chingchap')
+}
+
+// the techno kit: kick on every beat, hat on the offbeats, clap on 2 and 4
+function technoKit() {
+  return stack(kick.groove('four').gain(.8), hat.groove('offbeat'), clap.groove('backbeat').gain(.8))
+}
+
+// one section with one instrument in front: everything after it plays quietly behind
+function feature(name, bars, front, ...behind) {
+  return section(name, bars, front, stack(...behind).gain(.5))
+}
+
+// heterophony: every melodic instrument plays the same tune at its own density, as a Thai band does
+function everyone(tune) {
+  return stack(
+    tune.gain(.34),                                 // pong lang: the tune itself, 16th notes
+    khaen.follow(tune, 'eighth').gain(.27),         // khaen: one note per half beat
+    phin.follow(tune, 'beat').gain(.27),            // phin: one note per beat
+    ranat.follow(tune, 'beat').gain(.31),           // ranat: one note per beat, in octaves
+    wot.follow(tune, 'twobeats').up().gain(.41),    // wot: long notes on top
+    so.follow(tune, 'twobeats').down().gain(.27),   // so: long notes below
+    haisong.follow(tune, 'twobeats').gain(.27),     // hai song: the bass line
+  )
+}
+
+// ── the song: one instrument in front in each section, then everyone ──
+song(
+  section('khong', 2, khong.play('1 _ _ _  5- _ _ _').gain(.8)),
+  section('khaen', 4, khaen.play(theme)),                                // khaen brings its own drone
+  feature('ching', 2, ching.groove('chingchap'), khaen.drone()),
+  section('klong', 2, pulse(true)),
+  section('krap', 2, pulse(true), krap.groove('sync')),
+  section('chap yai', 2, pulse(true), krap.groove('sync'), chapyai.groove('bar')),
+  feature('ramana', 2, stack(ramana.groove('phloen'), ching.groove('chingchap')), klong.groove('ghost')),
+  feature('pong lang', 4, ponglang.play('1235 3532 1 _  5653 2321 2 _  3 5 6 5  3 2 1 _').gain(.8), pulse(true)),
+  feature('hai song', 4, haisong.play('1 ~ 1 3  2 ~ 1 5-  1 ~ 1 3  5- ~ 3 2'), pulse(true)),
+  feature('phin', 4, phin.play(answer), haisong.play('1 ~ ~ ~  5- ~ ~ ~'), pulse()),
+  feature('so', 4, so.play('1 _ _ _  2 3 _ 2  1 _ 5- _  1 _ _ _'), khaen.drone()),
+  feature('wot', 4, wot.play('1 _ 2 3  5 _ _ ~  55 3 2 3  1 _ _ _'), pulse(), krap.groove('sync')),
+  feature('ranat', 4, ranat.play('1 3 2 1  5- 1 2 _  33 2 1 2  3 _ _ _'), pulse()),
+  section('kick, hat, clap', 2, technoKit()),
+  section('bass and acid', 4, technoKit(),
+    bass.play('1 ~ ~ 1  ~ ~ 1 ~  5- ~ ~ 5-  ~ ~ 1 ~').gain(.55),
+    acid.play('1 1 3 1  5- 1 2 1  1 1 3 1  6- 1 2 1').gain(.55)),
+  feature('pad', 2, stack(pad.play('1 _ _ _  5- _ _ _'), technoKit()), bass.play(bassline)),
+  feature('electric phin', 4, stack(phinelec.play('1 ~ 1 3  5 3 2 1  5- ~ 5- 1  2 _ _ ~').gain(.62), technoKit()), bass.play(bassline)),
+  feature('organ', 4, organ.play('[1,3,5] _ _ _  [5-,2,4] _ _ _  [1,3,5] _ _ _  [5-,2,4] _ [1,3,5] _').gain(.38),
+    phinelec.play('~ ~ ~ ~  5 3 2 1  ~ ~ ~ ~  2 _ _ ~'), technoKit(), bass.play(bassline)),
+  section('everyone', 8,
+    everyone(ponglang.tune('noksai')),
+    stack(phinelec.play('1 ~ 1 3  5 3 2 1').gain(.2), bass.play(bassline).gain(.34), acid.play('1 1 3 1  5- 1 2 1').gain(.34),
+         pad.play('1 _ _ _  5- _ _ _').gain(.41), organ.play('[1,3,5] _ _ _  [5-,2,4] _ _ _').gain(.26)),
+    stack(pulse(true), krap.groove('sync').gain(.75), chapyai.groove('phrase'), ramana.groove('phloen').gain(.8),
+         khong.play('1 _ _ _  ~ ~ ~ ~  ~ ~ ~ ~  ~ ~ ~ ~'), technoKit()).gain(.41)),
+  section('ending', 2, khong.play('1 _ _ _  _ _ _ _').gain(.75), khaen.play("[1,4,1'] _ _ _  _ _ ~ ~").gain(.6), ponglang.play('1 ~ ~ ~  ~ ~ ~ ~').gain(.75)),
+)

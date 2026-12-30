@@ -1,0 +1,12 @@
+// ching: small cymbals
+// A pair of small cymbals: "ching" lets them ring (open), "chap" clamps them (damped).
+// They are the pulse of the whole band. Each section below plays one way of playing for 4 bars.
+
+setcpm(120/4)
+
+song(
+  section('basic ching and chap', 4, ching.groove('chingchap')),  // ching and chap alternate
+  section('song chan', 4, ching.groove('songchan')),  // medium: only on the second half
+  section('sam chan', 4, ching.groove('samchan')),  // slow
+  section('my own', 4, ching.hit('~ ching ~ chap  ching ching ~ chap  ~ ching ~ chap  ching ~ CHAP ~')),  // UPPERCASE = accent
+)

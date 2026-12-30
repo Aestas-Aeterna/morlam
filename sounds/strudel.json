@@ -1,0 +1,3281 @@
+{
+ "phin_rs": {
+  "a3": [
+   "samples-rebuilt/phin_rs/acoustic/A3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A3_5.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/acoustic/A4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A4_5.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/acoustic/A5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/A5_5.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/acoustic/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab3_5.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/acoustic/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab4_5.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/acoustic/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Ab5_5.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/acoustic/B3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B3_5.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/acoustic/B4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B4_5.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/acoustic/B5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/B5_5.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/acoustic/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb3_5.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/acoustic/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb4_5.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/acoustic/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Bb5_5.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/acoustic/C4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C4_5.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/acoustic/C5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C5_5.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/acoustic/C6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C6_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C6_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/C6_5.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/acoustic/D4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D4_5.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/acoustic/D5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D5_5.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/acoustic/D6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D6_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D6_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/D6_5.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/acoustic/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db4_5.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/acoustic/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db5_5.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/acoustic/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db6_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db6_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Db6_5.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/acoustic/E3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E3_5.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/acoustic/E4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E4_5.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/acoustic/E5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E5_5.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/acoustic/E6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E6_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E6_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/E6_5.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/acoustic/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb4_5.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/acoustic/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb5_5.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/acoustic/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb6_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb6_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Eb6_5.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/acoustic/F3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F3_5.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/acoustic/F4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F4_5.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/acoustic/F5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/F5_5.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/acoustic/G3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G3_5.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/acoustic/G4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G4_5.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/acoustic/G5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/G5_5.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/acoustic/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb3_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb3_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb3_5.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/acoustic/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb4_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb4_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb4_5.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/acoustic/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb5_3.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb5_4.ogg",
+   "samples-rebuilt/phin_rs/acoustic/Gb5_5.ogg"
+  ]
+ },
+ "phinelec_rs": {
+  "a3": [
+   "samples-rebuilt/phin_rs/electric/A3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/A3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/A3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/A3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/A3_5.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/electric/A4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/A4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/A4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/A4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/A4_5.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/electric/A5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/A5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/A5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/A5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/A5_5.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/electric/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab3_5.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/electric/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab4_5.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/electric/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Ab5_5.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/electric/B3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/B3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/B3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/B3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/B3_5.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/electric/B4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/B4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/B4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/B4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/B4_5.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/electric/B5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/B5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/B5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/B5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/B5_5.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/electric/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb3_5.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/electric/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb4_5.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/electric/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Bb5_5.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/electric/C4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/C4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/C4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/C4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/C4_5.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/electric/C5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/C5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/C5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/C5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/C5_5.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/electric/C6_1.ogg",
+   "samples-rebuilt/phin_rs/electric/C6_2.ogg",
+   "samples-rebuilt/phin_rs/electric/C6_3.ogg",
+   "samples-rebuilt/phin_rs/electric/C6_4.ogg",
+   "samples-rebuilt/phin_rs/electric/C6_5.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/electric/D4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/D4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/D4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/D4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/D4_5.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/electric/D5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/D5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/D5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/D5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/D5_5.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/electric/D6_1.ogg",
+   "samples-rebuilt/phin_rs/electric/D6_2.ogg",
+   "samples-rebuilt/phin_rs/electric/D6_3.ogg",
+   "samples-rebuilt/phin_rs/electric/D6_4.ogg",
+   "samples-rebuilt/phin_rs/electric/D6_5.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/electric/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Db4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Db4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Db4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Db4_5.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/electric/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Db5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Db5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Db5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Db5_5.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/electric/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Db6_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Db6_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Db6_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Db6_5.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/electric/E3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/E3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/E3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/E3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/E3_5.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/electric/E4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/E4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/E4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/E4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/E4_5.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/electric/E5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/E5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/E5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/E5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/E5_5.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/electric/E6_1.ogg",
+   "samples-rebuilt/phin_rs/electric/E6_2.ogg",
+   "samples-rebuilt/phin_rs/electric/E6_3.ogg",
+   "samples-rebuilt/phin_rs/electric/E6_4.ogg",
+   "samples-rebuilt/phin_rs/electric/E6_5.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/electric/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb4_5.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/electric/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb5_5.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/electric/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb6_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb6_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb6_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Eb6_5.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/electric/F3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/F3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/F3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/F3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/F3_5.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/electric/F4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/F4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/F4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/F4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/F4_5.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/electric/F5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/F5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/F5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/F5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/F5_5.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/electric/G3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/G3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/G3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/G3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/G3_5.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/electric/G4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/G4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/G4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/G4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/G4_5.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/electric/G5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/G5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/G5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/G5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/G5_5.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/electric/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb3_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb3_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb3_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb3_5.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/electric/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb4_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb4_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb4_5.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/electric/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb5_3.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb5_4.ogg",
+   "samples-rebuilt/phin_rs/electric/Gb5_5.ogg"
+  ]
+ },
+ "ching_rs": [
+  "samples-rebuilt/ching_rs/ching1.ogg",
+  "samples-rebuilt/ching_rs/ching2.ogg",
+  "samples-rebuilt/ching_rs/ching3.ogg"
+ ],
+ "chap_rs": [
+  "samples-rebuilt/chap_rs/chap1.ogg",
+  "samples-rebuilt/chap_rs/chap2.ogg",
+  "samples-rebuilt/chap_rs/chap3.ogg"
+ ],
+ "chapyai_rs": [
+  "samples-rebuilt/chapyai_rs/chapyai1.ogg",
+  "samples-rebuilt/chapyai_rs/chapyai2.ogg",
+  "samples-rebuilt/chapyai_rs/chapyai3.ogg"
+ ],
+ "so_rs": {
+  "a3": [
+   "samples-rebuilt/so_rs/A3_1.ogg",
+   "samples-rebuilt/so_rs/A3_2.ogg",
+   "samples-rebuilt/so_rs/A3_3.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/so_rs/A4_1.ogg",
+   "samples-rebuilt/so_rs/A4_2.ogg",
+   "samples-rebuilt/so_rs/A4_3.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/so_rs/A5_1.ogg",
+   "samples-rebuilt/so_rs/A5_2.ogg",
+   "samples-rebuilt/so_rs/A5_3.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/so_rs/Ab3_1.ogg",
+   "samples-rebuilt/so_rs/Ab3_2.ogg",
+   "samples-rebuilt/so_rs/Ab3_3.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/so_rs/Ab4_1.ogg",
+   "samples-rebuilt/so_rs/Ab4_2.ogg",
+   "samples-rebuilt/so_rs/Ab4_3.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/so_rs/Ab5_1.ogg",
+   "samples-rebuilt/so_rs/Ab5_2.ogg",
+   "samples-rebuilt/so_rs/Ab5_3.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/so_rs/B3_1.ogg",
+   "samples-rebuilt/so_rs/B3_2.ogg",
+   "samples-rebuilt/so_rs/B3_3.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/so_rs/B4_1.ogg",
+   "samples-rebuilt/so_rs/B4_2.ogg",
+   "samples-rebuilt/so_rs/B4_3.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/so_rs/Bb3_1.ogg",
+   "samples-rebuilt/so_rs/Bb3_2.ogg",
+   "samples-rebuilt/so_rs/Bb3_3.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/so_rs/Bb4_1.ogg",
+   "samples-rebuilt/so_rs/Bb4_2.ogg",
+   "samples-rebuilt/so_rs/Bb4_3.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/so_rs/C4_1.ogg",
+   "samples-rebuilt/so_rs/C4_2.ogg",
+   "samples-rebuilt/so_rs/C4_3.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/so_rs/C5_1.ogg",
+   "samples-rebuilt/so_rs/C5_2.ogg",
+   "samples-rebuilt/so_rs/C5_3.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/so_rs/D4_1.ogg",
+   "samples-rebuilt/so_rs/D4_2.ogg",
+   "samples-rebuilt/so_rs/D4_3.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/so_rs/D5_1.ogg",
+   "samples-rebuilt/so_rs/D5_2.ogg",
+   "samples-rebuilt/so_rs/D5_3.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/so_rs/Db4_1.ogg",
+   "samples-rebuilt/so_rs/Db4_2.ogg",
+   "samples-rebuilt/so_rs/Db4_3.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/so_rs/Db5_1.ogg",
+   "samples-rebuilt/so_rs/Db5_2.ogg",
+   "samples-rebuilt/so_rs/Db5_3.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/so_rs/E4_1.ogg",
+   "samples-rebuilt/so_rs/E4_2.ogg",
+   "samples-rebuilt/so_rs/E4_3.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/so_rs/E5_1.ogg",
+   "samples-rebuilt/so_rs/E5_2.ogg",
+   "samples-rebuilt/so_rs/E5_3.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/so_rs/Eb4_1.ogg",
+   "samples-rebuilt/so_rs/Eb4_2.ogg",
+   "samples-rebuilt/so_rs/Eb4_3.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/so_rs/Eb5_1.ogg",
+   "samples-rebuilt/so_rs/Eb5_2.ogg",
+   "samples-rebuilt/so_rs/Eb5_3.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/so_rs/F4_1.ogg",
+   "samples-rebuilt/so_rs/F4_2.ogg",
+   "samples-rebuilt/so_rs/F4_3.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/so_rs/F5_1.ogg",
+   "samples-rebuilt/so_rs/F5_2.ogg",
+   "samples-rebuilt/so_rs/F5_3.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/so_rs/G3_1.ogg",
+   "samples-rebuilt/so_rs/G3_2.ogg",
+   "samples-rebuilt/so_rs/G3_3.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/so_rs/G4_1.ogg",
+   "samples-rebuilt/so_rs/G4_2.ogg",
+   "samples-rebuilt/so_rs/G4_3.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/so_rs/G5_1.ogg",
+   "samples-rebuilt/so_rs/G5_2.ogg",
+   "samples-rebuilt/so_rs/G5_3.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/so_rs/Gb4_1.ogg",
+   "samples-rebuilt/so_rs/Gb4_2.ogg",
+   "samples-rebuilt/so_rs/Gb4_3.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/so_rs/Gb5_1.ogg",
+   "samples-rebuilt/so_rs/Gb5_2.ogg",
+   "samples-rebuilt/so_rs/Gb5_3.ogg"
+  ]
+ },
+ "phin_hammer": {
+  "a3": [
+   "samples-rebuilt/phin_rs/hammer/A3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/A3_2.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/hammer/A4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/A4_2.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/hammer/A5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/A5_2.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/hammer/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Ab3_2.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/hammer/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Ab4_2.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/hammer/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Ab5_2.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/hammer/B3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/B3_2.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/hammer/B4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/B4_2.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/hammer/B5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/B5_2.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/hammer/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Bb3_2.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/hammer/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Bb4_2.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/hammer/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Bb5_2.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/hammer/C4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/C4_2.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/hammer/C5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/C5_2.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/hammer/C6_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/C6_2.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/hammer/D4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/D4_2.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/hammer/D5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/D5_2.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/hammer/D6_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/D6_2.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/hammer/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Db4_2.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/hammer/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Db5_2.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/hammer/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Db6_2.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/hammer/E3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/E3_2.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/hammer/E4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/E4_2.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/hammer/E5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/E5_2.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/hammer/E6_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/E6_2.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/hammer/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Eb4_2.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/hammer/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Eb5_2.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/hammer/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Eb6_2.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/hammer/F3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/F3_2.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/hammer/F4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/F4_2.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/hammer/F5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/F5_2.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/hammer/G3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/G3_2.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/hammer/G4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/G4_2.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/hammer/G5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/G5_2.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/hammer/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Gb3_2.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/hammer/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Gb4_2.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/hammer/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/hammer/Gb5_2.ogg"
+  ]
+ },
+ "phin_slide": {
+  "a3": [
+   "samples-rebuilt/phin_rs/slide/A3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/A3_2.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/slide/A4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/A4_2.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/slide/A5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/A5_2.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/slide/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Ab3_2.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/slide/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Ab4_2.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/slide/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Ab5_2.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/slide/B3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/B3_2.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/slide/B4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/B4_2.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/slide/B5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/B5_2.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/slide/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Bb3_2.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/slide/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Bb4_2.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/slide/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Bb5_2.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/slide/C4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/C4_2.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/slide/C5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/C5_2.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/slide/C6_1.ogg",
+   "samples-rebuilt/phin_rs/slide/C6_2.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/slide/D4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/D4_2.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/slide/D5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/D5_2.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/slide/D6_1.ogg",
+   "samples-rebuilt/phin_rs/slide/D6_2.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/slide/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Db4_2.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/slide/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Db5_2.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/slide/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Db6_2.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/slide/E3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/E3_2.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/slide/E4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/E4_2.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/slide/E5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/E5_2.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/slide/E6_1.ogg",
+   "samples-rebuilt/phin_rs/slide/E6_2.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/slide/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Eb4_2.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/slide/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Eb5_2.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/slide/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Eb6_2.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/slide/F3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/F3_2.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/slide/F4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/F4_2.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/slide/F5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/F5_2.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/slide/G3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/G3_2.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/slide/G4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/G4_2.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/slide/G5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/G5_2.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/slide/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Gb3_2.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/slide/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Gb4_2.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/slide/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/slide/Gb5_2.ogg"
+  ]
+ },
+ "phin_bend": {
+  "a3": [
+   "samples-rebuilt/phin_rs/bend/A3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/A3_2.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/bend/A4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/A4_2.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/bend/A5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/A5_2.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/bend/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Ab3_2.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/bend/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Ab4_2.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/bend/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Ab5_2.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/bend/B3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/B3_2.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/bend/B4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/B4_2.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/bend/B5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/B5_2.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/bend/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Bb3_2.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/bend/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Bb4_2.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/bend/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Bb5_2.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/bend/C4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/C4_2.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/bend/C5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/C5_2.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/bend/C6_1.ogg",
+   "samples-rebuilt/phin_rs/bend/C6_2.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/bend/D4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/D4_2.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/bend/D5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/D5_2.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/bend/D6_1.ogg",
+   "samples-rebuilt/phin_rs/bend/D6_2.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/bend/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Db4_2.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/bend/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Db5_2.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/bend/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Db6_2.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/bend/E3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/E3_2.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/bend/E4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/E4_2.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/bend/E5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/E5_2.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/bend/E6_1.ogg",
+   "samples-rebuilt/phin_rs/bend/E6_2.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/bend/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Eb4_2.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/bend/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Eb5_2.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/bend/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Eb6_2.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/bend/F3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/F3_2.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/bend/F4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/F4_2.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/bend/F5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/F5_2.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/bend/G3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/G3_2.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/bend/G4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/G4_2.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/bend/G5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/G5_2.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/bend/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Gb3_2.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/bend/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Gb4_2.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/bend/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/bend/Gb5_2.ogg"
+  ]
+ },
+ "so_legato": {
+  "a3": "samples-rebuilt/so_rs/legato/A3.ogg",
+  "a4": "samples-rebuilt/so_rs/legato/A4.ogg",
+  "a5": "samples-rebuilt/so_rs/legato/A5.ogg",
+  "ab3": "samples-rebuilt/so_rs/legato/Ab3.ogg",
+  "ab4": "samples-rebuilt/so_rs/legato/Ab4.ogg",
+  "ab5": "samples-rebuilt/so_rs/legato/Ab5.ogg",
+  "b3": "samples-rebuilt/so_rs/legato/B3.ogg",
+  "b4": "samples-rebuilt/so_rs/legato/B4.ogg",
+  "bb3": "samples-rebuilt/so_rs/legato/Bb3.ogg",
+  "bb4": "samples-rebuilt/so_rs/legato/Bb4.ogg",
+  "c4": "samples-rebuilt/so_rs/legato/C4.ogg",
+  "c5": "samples-rebuilt/so_rs/legato/C5.ogg",
+  "d4": "samples-rebuilt/so_rs/legato/D4.ogg",
+  "d5": "samples-rebuilt/so_rs/legato/D5.ogg",
+  "db4": "samples-rebuilt/so_rs/legato/Db4.ogg",
+  "db5": "samples-rebuilt/so_rs/legato/Db5.ogg",
+  "e4": "samples-rebuilt/so_rs/legato/E4.ogg",
+  "e5": "samples-rebuilt/so_rs/legato/E5.ogg",
+  "eb4": "samples-rebuilt/so_rs/legato/Eb4.ogg",
+  "eb5": "samples-rebuilt/so_rs/legato/Eb5.ogg",
+  "f4": "samples-rebuilt/so_rs/legato/F4.ogg",
+  "f5": "samples-rebuilt/so_rs/legato/F5.ogg",
+  "g3": "samples-rebuilt/so_rs/legato/G3.ogg",
+  "g4": "samples-rebuilt/so_rs/legato/G4.ogg",
+  "g5": "samples-rebuilt/so_rs/legato/G5.ogg",
+  "gb4": "samples-rebuilt/so_rs/legato/Gb4.ogg",
+  "gb5": "samples-rebuilt/so_rs/legato/Gb5.ogg"
+ },
+ "so_slide": {
+  "a3": "samples-rebuilt/so_rs/slide/A3.ogg",
+  "a4": "samples-rebuilt/so_rs/slide/A4.ogg",
+  "a5": "samples-rebuilt/so_rs/slide/A5.ogg",
+  "ab3": "samples-rebuilt/so_rs/slide/Ab3.ogg",
+  "ab4": "samples-rebuilt/so_rs/slide/Ab4.ogg",
+  "ab5": "samples-rebuilt/so_rs/slide/Ab5.ogg",
+  "b3": "samples-rebuilt/so_rs/slide/B3.ogg",
+  "b4": "samples-rebuilt/so_rs/slide/B4.ogg",
+  "bb3": "samples-rebuilt/so_rs/slide/Bb3.ogg",
+  "bb4": "samples-rebuilt/so_rs/slide/Bb4.ogg",
+  "c4": "samples-rebuilt/so_rs/slide/C4.ogg",
+  "c5": "samples-rebuilt/so_rs/slide/C5.ogg",
+  "d4": "samples-rebuilt/so_rs/slide/D4.ogg",
+  "d5": "samples-rebuilt/so_rs/slide/D5.ogg",
+  "db4": "samples-rebuilt/so_rs/slide/Db4.ogg",
+  "db5": "samples-rebuilt/so_rs/slide/Db5.ogg",
+  "e4": "samples-rebuilt/so_rs/slide/E4.ogg",
+  "e5": "samples-rebuilt/so_rs/slide/E5.ogg",
+  "eb4": "samples-rebuilt/so_rs/slide/Eb4.ogg",
+  "eb5": "samples-rebuilt/so_rs/slide/Eb5.ogg",
+  "f4": "samples-rebuilt/so_rs/slide/F4.ogg",
+  "f5": "samples-rebuilt/so_rs/slide/F5.ogg",
+  "g3": "samples-rebuilt/so_rs/slide/G3.ogg",
+  "g4": "samples-rebuilt/so_rs/slide/G4.ogg",
+  "g5": "samples-rebuilt/so_rs/slide/G5.ogg",
+  "gb4": "samples-rebuilt/so_rs/slide/Gb4.ogg",
+  "gb5": "samples-rebuilt/so_rs/slide/Gb5.ogg"
+ },
+ "phinelec_hammer": {
+  "a3": [
+   "samples-rebuilt/phin_rs/electric_hammer/A3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/A3_2.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/electric_hammer/A4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/A4_2.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/electric_hammer/A5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/A5_2.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/electric_hammer/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Ab3_2.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/electric_hammer/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Ab4_2.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/electric_hammer/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Ab5_2.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/electric_hammer/B3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/B3_2.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/electric_hammer/B4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/B4_2.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/electric_hammer/B5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/B5_2.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/electric_hammer/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Bb3_2.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/electric_hammer/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Bb4_2.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/electric_hammer/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Bb5_2.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/electric_hammer/C4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/C4_2.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/electric_hammer/C5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/C5_2.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/electric_hammer/C6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/C6_2.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/electric_hammer/D4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/D4_2.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/electric_hammer/D5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/D5_2.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/electric_hammer/D6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/D6_2.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/electric_hammer/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Db4_2.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/electric_hammer/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Db5_2.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/electric_hammer/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Db6_2.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/electric_hammer/E3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/E3_2.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/electric_hammer/E4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/E4_2.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/electric_hammer/E5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/E5_2.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/electric_hammer/E6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/E6_2.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/electric_hammer/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Eb4_2.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/electric_hammer/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Eb5_2.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/electric_hammer/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Eb6_2.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/electric_hammer/F3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/F3_2.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/electric_hammer/F4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/F4_2.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/electric_hammer/F5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/F5_2.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/electric_hammer/G3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/G3_2.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/electric_hammer/G4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/G4_2.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/electric_hammer/G5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/G5_2.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/electric_hammer/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Gb3_2.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/electric_hammer/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Gb4_2.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/electric_hammer/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_hammer/Gb5_2.ogg"
+  ]
+ },
+ "phinelec_slide": {
+  "a3": [
+   "samples-rebuilt/phin_rs/electric_slide/A3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/A3_2.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/electric_slide/A4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/A4_2.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/electric_slide/A5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/A5_2.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/electric_slide/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Ab3_2.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/electric_slide/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Ab4_2.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/electric_slide/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Ab5_2.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/electric_slide/B3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/B3_2.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/electric_slide/B4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/B4_2.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/electric_slide/B5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/B5_2.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/electric_slide/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Bb3_2.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/electric_slide/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Bb4_2.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/electric_slide/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Bb5_2.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/electric_slide/C4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/C4_2.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/electric_slide/C5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/C5_2.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/electric_slide/C6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/C6_2.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/electric_slide/D4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/D4_2.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/electric_slide/D5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/D5_2.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/electric_slide/D6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/D6_2.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/electric_slide/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Db4_2.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/electric_slide/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Db5_2.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/electric_slide/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Db6_2.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/electric_slide/E3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/E3_2.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/electric_slide/E4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/E4_2.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/electric_slide/E5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/E5_2.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/electric_slide/E6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/E6_2.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/electric_slide/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Eb4_2.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/electric_slide/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Eb5_2.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/electric_slide/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Eb6_2.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/electric_slide/F3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/F3_2.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/electric_slide/F4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/F4_2.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/electric_slide/F5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/F5_2.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/electric_slide/G3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/G3_2.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/electric_slide/G4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/G4_2.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/electric_slide/G5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/G5_2.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/electric_slide/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Gb3_2.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/electric_slide/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Gb4_2.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/electric_slide/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_slide/Gb5_2.ogg"
+  ]
+ },
+ "phinelec_bend": {
+  "a3": [
+   "samples-rebuilt/phin_rs/electric_bend/A3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/A3_2.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/electric_bend/A4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/A4_2.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/electric_bend/A5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/A5_2.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/electric_bend/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Ab3_2.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/electric_bend/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Ab4_2.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/electric_bend/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Ab5_2.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/electric_bend/B3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/B3_2.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/electric_bend/B4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/B4_2.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/electric_bend/B5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/B5_2.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/electric_bend/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Bb3_2.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/electric_bend/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Bb4_2.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/electric_bend/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Bb5_2.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/electric_bend/C4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/C4_2.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/electric_bend/C5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/C5_2.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/electric_bend/C6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/C6_2.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/electric_bend/D4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/D4_2.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/electric_bend/D5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/D5_2.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/electric_bend/D6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/D6_2.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/electric_bend/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Db4_2.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/electric_bend/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Db5_2.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/electric_bend/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Db6_2.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/electric_bend/E3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/E3_2.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/electric_bend/E4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/E4_2.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/electric_bend/E5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/E5_2.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/electric_bend/E6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/E6_2.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/electric_bend/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Eb4_2.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/electric_bend/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Eb5_2.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/electric_bend/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Eb6_2.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/electric_bend/F3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/F3_2.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/electric_bend/F4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/F4_2.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/electric_bend/F5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/F5_2.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/electric_bend/G3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/G3_2.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/electric_bend/G4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/G4_2.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/electric_bend/G5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/G5_2.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/electric_bend/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Gb3_2.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/electric_bend/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Gb4_2.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/electric_bend/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_bend/Gb5_2.ogg"
+  ]
+ },
+ "phin_rs_p": {
+  "a3": [
+   "samples-rebuilt/phin_rs/acoustic_p/A3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/A3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/A3_3.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/acoustic_p/A4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/A4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/A4_3.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/acoustic_p/A5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/A5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/A5_3.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/acoustic_p/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Ab3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Ab3_3.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/acoustic_p/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Ab4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Ab4_3.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/acoustic_p/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Ab5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Ab5_3.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/acoustic_p/B3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/B3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/B3_3.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/acoustic_p/B4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/B4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/B4_3.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/acoustic_p/B5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/B5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/B5_3.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/acoustic_p/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Bb3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Bb3_3.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/acoustic_p/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Bb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Bb4_3.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/acoustic_p/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Bb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Bb5_3.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/acoustic_p/C4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/C4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/C4_3.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/acoustic_p/C5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/C5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/C5_3.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/acoustic_p/C6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/C6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/C6_3.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/acoustic_p/D4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/D4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/D4_3.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/acoustic_p/D5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/D5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/D5_3.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/acoustic_p/D6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/D6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/D6_3.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/acoustic_p/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Db4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Db4_3.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/acoustic_p/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Db5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Db5_3.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/acoustic_p/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Db6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Db6_3.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/acoustic_p/E3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E3_3.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/acoustic_p/E4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E4_3.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/acoustic_p/E5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E5_3.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/acoustic_p/E6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/E6_3.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/acoustic_p/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Eb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Eb4_3.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/acoustic_p/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Eb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Eb5_3.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/acoustic_p/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Eb6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Eb6_3.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/acoustic_p/F3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/F3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/F3_3.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/acoustic_p/F4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/F4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/F4_3.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/acoustic_p/F5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/F5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/F5_3.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/acoustic_p/G3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/G3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/G3_3.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/acoustic_p/G4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/G4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/G4_3.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/acoustic_p/G5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/G5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/G5_3.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/acoustic_p/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Gb3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Gb3_3.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/acoustic_p/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Gb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Gb4_3.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/acoustic_p/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Gb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_p/Gb5_3.ogg"
+  ]
+ },
+ "phin_rs_f": {
+  "a3": [
+   "samples-rebuilt/phin_rs/acoustic_f/A3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/A3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/A3_3.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/acoustic_f/A4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/A4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/A4_3.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/acoustic_f/A5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/A5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/A5_3.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/acoustic_f/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Ab3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Ab3_3.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/acoustic_f/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Ab4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Ab4_3.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/acoustic_f/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Ab5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Ab5_3.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/acoustic_f/B3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/B3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/B3_3.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/acoustic_f/B4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/B4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/B4_3.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/acoustic_f/B5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/B5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/B5_3.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/acoustic_f/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Bb3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Bb3_3.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/acoustic_f/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Bb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Bb4_3.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/acoustic_f/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Bb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Bb5_3.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/acoustic_f/C4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/C4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/C4_3.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/acoustic_f/C5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/C5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/C5_3.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/acoustic_f/C6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/C6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/C6_3.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/acoustic_f/D4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/D4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/D4_3.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/acoustic_f/D5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/D5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/D5_3.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/acoustic_f/D6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/D6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/D6_3.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/acoustic_f/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Db4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Db4_3.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/acoustic_f/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Db5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Db5_3.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/acoustic_f/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Db6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Db6_3.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/acoustic_f/E3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E3_3.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/acoustic_f/E4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E4_3.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/acoustic_f/E5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E5_3.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/acoustic_f/E6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/E6_3.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/acoustic_f/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Eb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Eb4_3.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/acoustic_f/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Eb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Eb5_3.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/acoustic_f/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Eb6_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Eb6_3.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/acoustic_f/F3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/F3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/F3_3.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/acoustic_f/F4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/F4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/F4_3.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/acoustic_f/F5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/F5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/F5_3.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/acoustic_f/G3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/G3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/G3_3.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/acoustic_f/G4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/G4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/G4_3.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/acoustic_f/G5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/G5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/G5_3.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/acoustic_f/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Gb3_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Gb3_3.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/acoustic_f/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Gb4_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Gb4_3.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/acoustic_f/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Gb5_2.ogg",
+   "samples-rebuilt/phin_rs/acoustic_f/Gb5_3.ogg"
+  ]
+ },
+ "phinelec_rs_p": {
+  "a3": [
+   "samples-rebuilt/phin_rs/electric_p/A3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/A3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/A3_3.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/electric_p/A4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/A4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/A4_3.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/electric_p/A5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/A5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/A5_3.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/electric_p/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Ab3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Ab3_3.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/electric_p/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Ab4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Ab4_3.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/electric_p/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Ab5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Ab5_3.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/electric_p/B3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/B3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/B3_3.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/electric_p/B4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/B4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/B4_3.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/electric_p/B5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/B5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/B5_3.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/electric_p/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Bb3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Bb3_3.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/electric_p/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Bb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Bb4_3.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/electric_p/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Bb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Bb5_3.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/electric_p/C4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/C4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/C4_3.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/electric_p/C5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/C5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/C5_3.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/electric_p/C6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/C6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/C6_3.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/electric_p/D4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/D4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/D4_3.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/electric_p/D5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/D5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/D5_3.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/electric_p/D6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/D6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/D6_3.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/electric_p/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Db4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Db4_3.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/electric_p/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Db5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Db5_3.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/electric_p/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Db6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Db6_3.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/electric_p/E3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E3_3.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/electric_p/E4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E4_3.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/electric_p/E5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E5_3.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/electric_p/E6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/E6_3.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/electric_p/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Eb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Eb4_3.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/electric_p/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Eb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Eb5_3.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/electric_p/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Eb6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Eb6_3.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/electric_p/F3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/F3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/F3_3.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/electric_p/F4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/F4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/F4_3.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/electric_p/F5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/F5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/F5_3.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/electric_p/G3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/G3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/G3_3.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/electric_p/G4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/G4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/G4_3.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/electric_p/G5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/G5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/G5_3.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/electric_p/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Gb3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Gb3_3.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/electric_p/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Gb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Gb4_3.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/electric_p/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Gb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_p/Gb5_3.ogg"
+  ]
+ },
+ "phinelec_rs_f": {
+  "a3": [
+   "samples-rebuilt/phin_rs/electric_f/A3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/A3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/A3_3.ogg"
+  ],
+  "a4": [
+   "samples-rebuilt/phin_rs/electric_f/A4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/A4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/A4_3.ogg"
+  ],
+  "a5": [
+   "samples-rebuilt/phin_rs/electric_f/A5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/A5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/A5_3.ogg"
+  ],
+  "ab3": [
+   "samples-rebuilt/phin_rs/electric_f/Ab3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Ab3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Ab3_3.ogg"
+  ],
+  "ab4": [
+   "samples-rebuilt/phin_rs/electric_f/Ab4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Ab4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Ab4_3.ogg"
+  ],
+  "ab5": [
+   "samples-rebuilt/phin_rs/electric_f/Ab5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Ab5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Ab5_3.ogg"
+  ],
+  "b3": [
+   "samples-rebuilt/phin_rs/electric_f/B3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/B3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/B3_3.ogg"
+  ],
+  "b4": [
+   "samples-rebuilt/phin_rs/electric_f/B4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/B4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/B4_3.ogg"
+  ],
+  "b5": [
+   "samples-rebuilt/phin_rs/electric_f/B5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/B5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/B5_3.ogg"
+  ],
+  "bb3": [
+   "samples-rebuilt/phin_rs/electric_f/Bb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Bb3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Bb3_3.ogg"
+  ],
+  "bb4": [
+   "samples-rebuilt/phin_rs/electric_f/Bb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Bb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Bb4_3.ogg"
+  ],
+  "bb5": [
+   "samples-rebuilt/phin_rs/electric_f/Bb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Bb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Bb5_3.ogg"
+  ],
+  "c4": [
+   "samples-rebuilt/phin_rs/electric_f/C4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/C4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/C4_3.ogg"
+  ],
+  "c5": [
+   "samples-rebuilt/phin_rs/electric_f/C5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/C5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/C5_3.ogg"
+  ],
+  "c6": [
+   "samples-rebuilt/phin_rs/electric_f/C6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/C6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/C6_3.ogg"
+  ],
+  "d4": [
+   "samples-rebuilt/phin_rs/electric_f/D4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/D4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/D4_3.ogg"
+  ],
+  "d5": [
+   "samples-rebuilt/phin_rs/electric_f/D5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/D5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/D5_3.ogg"
+  ],
+  "d6": [
+   "samples-rebuilt/phin_rs/electric_f/D6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/D6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/D6_3.ogg"
+  ],
+  "db4": [
+   "samples-rebuilt/phin_rs/electric_f/Db4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Db4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Db4_3.ogg"
+  ],
+  "db5": [
+   "samples-rebuilt/phin_rs/electric_f/Db5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Db5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Db5_3.ogg"
+  ],
+  "db6": [
+   "samples-rebuilt/phin_rs/electric_f/Db6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Db6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Db6_3.ogg"
+  ],
+  "e3": [
+   "samples-rebuilt/phin_rs/electric_f/E3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E3_3.ogg"
+  ],
+  "e4": [
+   "samples-rebuilt/phin_rs/electric_f/E4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E4_3.ogg"
+  ],
+  "e5": [
+   "samples-rebuilt/phin_rs/electric_f/E5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E5_3.ogg"
+  ],
+  "e6": [
+   "samples-rebuilt/phin_rs/electric_f/E6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/E6_3.ogg"
+  ],
+  "eb4": [
+   "samples-rebuilt/phin_rs/electric_f/Eb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Eb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Eb4_3.ogg"
+  ],
+  "eb5": [
+   "samples-rebuilt/phin_rs/electric_f/Eb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Eb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Eb5_3.ogg"
+  ],
+  "eb6": [
+   "samples-rebuilt/phin_rs/electric_f/Eb6_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Eb6_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Eb6_3.ogg"
+  ],
+  "f3": [
+   "samples-rebuilt/phin_rs/electric_f/F3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/F3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/F3_3.ogg"
+  ],
+  "f4": [
+   "samples-rebuilt/phin_rs/electric_f/F4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/F4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/F4_3.ogg"
+  ],
+  "f5": [
+   "samples-rebuilt/phin_rs/electric_f/F5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/F5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/F5_3.ogg"
+  ],
+  "g3": [
+   "samples-rebuilt/phin_rs/electric_f/G3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/G3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/G3_3.ogg"
+  ],
+  "g4": [
+   "samples-rebuilt/phin_rs/electric_f/G4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/G4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/G4_3.ogg"
+  ],
+  "g5": [
+   "samples-rebuilt/phin_rs/electric_f/G5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/G5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/G5_3.ogg"
+  ],
+  "gb3": [
+   "samples-rebuilt/phin_rs/electric_f/Gb3_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Gb3_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Gb3_3.ogg"
+  ],
+  "gb4": [
+   "samples-rebuilt/phin_rs/electric_f/Gb4_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Gb4_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Gb4_3.ogg"
+  ],
+  "gb5": [
+   "samples-rebuilt/phin_rs/electric_f/Gb5_1.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Gb5_2.ogg",
+   "samples-rebuilt/phin_rs/electric_f/Gb5_3.ogg"
+  ]
+ },
+ "thaigong_pp": {
+  "a4": "samples-public/thaigong_rs/pp/A4.ogg",
+  "ab4": "samples-public/thaigong_rs/pp/Ab4.ogg",
+  "b4": "samples-public/thaigong_rs/pp/B4.ogg",
+  "bb4": "samples-public/thaigong_rs/pp/Bb4.ogg",
+  "c4": "samples-public/thaigong_rs/pp/C4.ogg",
+  "c5": "samples-public/thaigong_rs/pp/C5.ogg",
+  "d4": "samples-public/thaigong_rs/pp/D4.ogg",
+  "db4": "samples-public/thaigong_rs/pp/Db4.ogg",
+  "e4": "samples-public/thaigong_rs/pp/E4.ogg",
+  "eb4": "samples-public/thaigong_rs/pp/Eb4.ogg",
+  "f4": "samples-public/thaigong_rs/pp/F4.ogg",
+  "g4": "samples-public/thaigong_rs/pp/G4.ogg",
+  "gb4": "samples-public/thaigong_rs/pp/Gb4.ogg"
+ },
+ "thaigong": {
+  "a4": "samples-public/thaigong_rs/mf/A4.ogg",
+  "ab4": "samples-public/thaigong_rs/mf/Ab4.ogg",
+  "b4": "samples-public/thaigong_rs/mf/B4.ogg",
+  "bb4": "samples-public/thaigong_rs/mf/Bb4.ogg",
+  "c4": "samples-public/thaigong_rs/mf/C4.ogg",
+  "c5": "samples-public/thaigong_rs/mf/C5.ogg",
+  "d4": "samples-public/thaigong_rs/mf/D4.ogg",
+  "db4": "samples-public/thaigong_rs/mf/Db4.ogg",
+  "e4": "samples-public/thaigong_rs/mf/E4.ogg",
+  "eb4": "samples-public/thaigong_rs/mf/Eb4.ogg",
+  "f4": "samples-public/thaigong_rs/mf/F4.ogg",
+  "g4": "samples-public/thaigong_rs/mf/G4.ogg",
+  "gb4": "samples-public/thaigong_rs/mf/Gb4.ogg"
+ },
+ "thaigong_ff": {
+  "a4": "samples-public/thaigong_rs/ff/A4.ogg",
+  "ab4": "samples-public/thaigong_rs/ff/Ab4.ogg",
+  "b4": "samples-public/thaigong_rs/ff/B4.ogg",
+  "bb4": "samples-public/thaigong_rs/ff/Bb4.ogg",
+  "c4": "samples-public/thaigong_rs/ff/C4.ogg",
+  "c5": "samples-public/thaigong_rs/ff/C5.ogg",
+  "d4": "samples-public/thaigong_rs/ff/D4.ogg",
+  "db4": "samples-public/thaigong_rs/ff/Db4.ogg",
+  "e4": "samples-public/thaigong_rs/ff/E4.ogg",
+  "eb4": "samples-public/thaigong_rs/ff/Eb4.ogg",
+  "f4": "samples-public/thaigong_rs/ff/F4.ogg",
+  "g4": "samples-public/thaigong_rs/ff/G4.ogg",
+  "gb4": "samples-public/thaigong_rs/ff/Gb4.ogg"
+ },
+ "klong_laos": [
+  "samples-public/klong_rs/high0.ogg",
+  "samples-public/klong_rs/high1.ogg",
+  "samples-public/klong_rs/high2.ogg",
+  "samples-public/klong_rs/low0.ogg",
+  "samples-public/klong_rs/low1.ogg",
+  "samples-public/klong_rs/low2.ogg"
+ ],
+ "ranat": {
+  "gb3": [
+   "samples-public/ranat_rs/Gb3_1.ogg",
+   "samples-public/ranat_rs/Gb3_2.ogg",
+   "samples-public/ranat_rs/Gb3_3.ogg"
+  ],
+  "g3": [
+   "samples-public/ranat_rs/G3_1.ogg",
+   "samples-public/ranat_rs/G3_2.ogg",
+   "samples-public/ranat_rs/G3_3.ogg"
+  ],
+  "ab3": [
+   "samples-public/ranat_rs/Ab3_1.ogg",
+   "samples-public/ranat_rs/Ab3_2.ogg",
+   "samples-public/ranat_rs/Ab3_3.ogg"
+  ],
+  "a3": [
+   "samples-public/ranat_rs/A3_1.ogg",
+   "samples-public/ranat_rs/A3_2.ogg",
+   "samples-public/ranat_rs/A3_3.ogg"
+  ],
+  "bb3": [
+   "samples-public/ranat_rs/Bb3_1.ogg",
+   "samples-public/ranat_rs/Bb3_2.ogg",
+   "samples-public/ranat_rs/Bb3_3.ogg"
+  ],
+  "b3": [
+   "samples-public/ranat_rs/B3_1.ogg",
+   "samples-public/ranat_rs/B3_2.ogg",
+   "samples-public/ranat_rs/B3_3.ogg"
+  ],
+  "c4": [
+   "samples-public/ranat_rs/C4_1.ogg",
+   "samples-public/ranat_rs/C4_2.ogg",
+   "samples-public/ranat_rs/C4_3.ogg"
+  ],
+  "db4": [
+   "samples-public/ranat_rs/Db4_1.ogg",
+   "samples-public/ranat_rs/Db4_2.ogg",
+   "samples-public/ranat_rs/Db4_3.ogg"
+  ],
+  "d4": [
+   "samples-public/ranat_rs/D4_1.ogg",
+   "samples-public/ranat_rs/D4_2.ogg",
+   "samples-public/ranat_rs/D4_3.ogg"
+  ],
+  "eb4": [
+   "samples-public/ranat_rs/Eb4_1.ogg",
+   "samples-public/ranat_rs/Eb4_2.ogg",
+   "samples-public/ranat_rs/Eb4_3.ogg"
+  ],
+  "e4": [
+   "samples-public/ranat_rs/E4_1.ogg",
+   "samples-public/ranat_rs/E4_2.ogg",
+   "samples-public/ranat_rs/E4_3.ogg"
+  ],
+  "f4": [
+   "samples-public/ranat_rs/F4_1.ogg",
+   "samples-public/ranat_rs/F4_2.ogg",
+   "samples-public/ranat_rs/F4_3.ogg"
+  ],
+  "gb4": [
+   "samples-public/ranat_rs/Gb4_1.ogg",
+   "samples-public/ranat_rs/Gb4_2.ogg",
+   "samples-public/ranat_rs/Gb4_3.ogg"
+  ],
+  "g4": [
+   "samples-public/ranat_rs/G4_1.ogg",
+   "samples-public/ranat_rs/G4_2.ogg",
+   "samples-public/ranat_rs/G4_3.ogg"
+  ],
+  "ab4": [
+   "samples-public/ranat_rs/Ab4_1.ogg",
+   "samples-public/ranat_rs/Ab4_2.ogg",
+   "samples-public/ranat_rs/Ab4_3.ogg"
+  ],
+  "a4": [
+   "samples-public/ranat_rs/A4_1.ogg",
+   "samples-public/ranat_rs/A4_2.ogg",
+   "samples-public/ranat_rs/A4_3.ogg"
+  ],
+  "bb4": [
+   "samples-public/ranat_rs/Bb4_1.ogg",
+   "samples-public/ranat_rs/Bb4_2.ogg",
+   "samples-public/ranat_rs/Bb4_3.ogg"
+  ],
+  "b4": [
+   "samples-public/ranat_rs/B4_1.ogg",
+   "samples-public/ranat_rs/B4_2.ogg",
+   "samples-public/ranat_rs/B4_3.ogg"
+  ],
+  "c5": [
+   "samples-public/ranat_rs/C5_1.ogg",
+   "samples-public/ranat_rs/C5_2.ogg",
+   "samples-public/ranat_rs/C5_3.ogg"
+  ],
+  "db5": [
+   "samples-public/ranat_rs/Db5_1.ogg",
+   "samples-public/ranat_rs/Db5_2.ogg",
+   "samples-public/ranat_rs/Db5_3.ogg"
+  ],
+  "d5": [
+   "samples-public/ranat_rs/D5_1.ogg",
+   "samples-public/ranat_rs/D5_2.ogg",
+   "samples-public/ranat_rs/D5_3.ogg"
+  ],
+  "eb5": [
+   "samples-public/ranat_rs/Eb5_1.ogg",
+   "samples-public/ranat_rs/Eb5_2.ogg",
+   "samples-public/ranat_rs/Eb5_3.ogg"
+  ],
+  "e5": [
+   "samples-public/ranat_rs/E5_1.ogg",
+   "samples-public/ranat_rs/E5_2.ogg",
+   "samples-public/ranat_rs/E5_3.ogg"
+  ],
+  "f5": [
+   "samples-public/ranat_rs/F5_1.ogg",
+   "samples-public/ranat_rs/F5_2.ogg",
+   "samples-public/ranat_rs/F5_3.ogg"
+  ],
+  "gb5": [
+   "samples-public/ranat_rs/Gb5_1.ogg",
+   "samples-public/ranat_rs/Gb5_2.ogg",
+   "samples-public/ranat_rs/Gb5_3.ogg"
+  ]
+ },
+ "khaen": {
+  "a3": "samples-public/khaen/A3.ogg",
+  "a4": "samples-public/khaen/A4.ogg",
+  "a5": "samples-public/khaen/A5.ogg",
+  "ab3": "samples-public/khaen/Ab3.ogg",
+  "ab4": "samples-public/khaen/Ab4.ogg",
+  "ab5": "samples-public/khaen/Ab5.ogg",
+  "b3": "samples-public/khaen/B3.ogg",
+  "b4": "samples-public/khaen/B4.ogg",
+  "b5": "samples-public/khaen/B5.ogg",
+  "bb3": "samples-public/khaen/Bb3.ogg",
+  "bb4": "samples-public/khaen/Bb4.ogg",
+  "bb5": "samples-public/khaen/Bb5.ogg",
+  "c4": "samples-public/khaen/C4.ogg",
+  "c5": "samples-public/khaen/C5.ogg",
+  "c6": "samples-public/khaen/C6.ogg",
+  "d4": "samples-public/khaen/D4.ogg",
+  "d5": "samples-public/khaen/D5.ogg",
+  "d6": "samples-public/khaen/D6.ogg",
+  "db4": "samples-public/khaen/Db4.ogg",
+  "db5": "samples-public/khaen/Db5.ogg",
+  "db6": "samples-public/khaen/Db6.ogg",
+  "e4": "samples-public/khaen/E4.ogg",
+  "e5": "samples-public/khaen/E5.ogg",
+  "eb4": "samples-public/khaen/Eb4.ogg",
+  "eb5": "samples-public/khaen/Eb5.ogg",
+  "eb6": "samples-public/khaen/Eb6.ogg",
+  "f4": "samples-public/khaen/F4.ogg",
+  "f5": "samples-public/khaen/F5.ogg",
+  "g3": "samples-public/khaen/G3.ogg",
+  "g4": "samples-public/khaen/G4.ogg",
+  "g5": "samples-public/khaen/G5.ogg",
+  "gb4": "samples-public/khaen/Gb4.ogg",
+  "gb5": "samples-public/khaen/Gb5.ogg"
+ },
+ "khaen_phrase": [
+  "samples-public/khaen_phrase/phrase0.ogg",
+  "samples-public/khaen_phrase/phrase1.ogg",
+  "samples-public/khaen_phrase/phrase2.ogg",
+  "samples-public/khaen_phrase/phrase3.ogg",
+  "samples-public/khaen_phrase/phrase4.ogg",
+  "samples-public/khaen_phrase/phrase5.ogg",
+  "samples-public/khaen_phrase/phrase6.ogg",
+  "samples-public/khaen_phrase/phrase7.ogg",
+  "samples-public/khaen_phrase/phrase8.ogg",
+  "samples-public/khaen_phrase/phrase9.ogg"
+ ],
+ "khaen_drone": [
+  "samples-public/khaen_extra/drone_a.ogg",
+  "samples-public/khaen_extra/drone_d.ogg",
+  "samples-public/khaen_extra/drone_e.ogg",
+  "samples-public/khaen_extra/drone_g.ogg",
+  "samples-public/khaen_extra/drone_c.ogg"
+ ],
+ "khaen_chord": [
+  "samples-public/khaen_extra/chord_am.ogg",
+  "samples-public/khaen_extra/chord_c.ogg",
+  "samples-public/khaen_extra/chord_g.ogg",
+  "samples-public/khaen_extra/chord_dm.ogg",
+  "samples-public/khaen_extra/chord_em.ogg"
+ ],
+ "wot": {
+  "a4": "samples-public/wot/a4.ogg",
+  "a5": "samples-public/wot/a5.ogg",
+  "b4": "samples-public/wot/b4.ogg",
+  "b5": "samples-public/wot/b5.ogg",
+  "c5": "samples-public/wot/c5.ogg",
+  "c6": "samples-public/wot/c6.ogg",
+  "d5": "samples-public/wot/d5.ogg",
+  "d6": "samples-public/wot/d6.ogg",
+  "e5": "samples-public/wot/e5.ogg",
+  "e6": "samples-public/wot/e6.ogg",
+  "f5": "samples-public/wot/f5.ogg",
+  "g4": "samples-public/wot/g4.ogg",
+  "g5": "samples-public/wot/g5.ogg"
+ },
+ "ponglang": {
+  "a3": "samples-public/ponglang/a3.ogg",
+  "a4": "samples-public/ponglang/a4.ogg",
+  "a5": "samples-public/ponglang/a5.ogg",
+  "ab3": "samples-public/ponglang/ab3.ogg",
+  "ab4": "samples-public/ponglang/ab4.ogg",
+  "ab5": "samples-public/ponglang/ab5.ogg",
+  "b3": "samples-public/ponglang/b3.ogg",
+  "b4": "samples-public/ponglang/b4.ogg",
+  "b5": "samples-public/ponglang/b5.ogg",
+  "bb3": "samples-public/ponglang/bb3.ogg",
+  "bb4": "samples-public/ponglang/bb4.ogg",
+  "bb5": "samples-public/ponglang/bb5.ogg",
+  "c4": "samples-public/ponglang/c4.ogg",
+  "c5": "samples-public/ponglang/c5.ogg",
+  "c6": "samples-public/ponglang/c6.ogg",
+  "d4": "samples-public/ponglang/d4.ogg",
+  "d5": "samples-public/ponglang/d5.ogg",
+  "db4": "samples-public/ponglang/db4.ogg",
+  "db5": "samples-public/ponglang/db5.ogg",
+  "db6": "samples-public/ponglang/db6.ogg",
+  "e3": "samples-public/ponglang/e3.ogg",
+  "e4": "samples-public/ponglang/e4.ogg",
+  "e5": "samples-public/ponglang/e5.ogg",
+  "eb4": "samples-public/ponglang/eb4.ogg",
+  "eb5": "samples-public/ponglang/eb5.ogg",
+  "f3": "samples-public/ponglang/f3.ogg",
+  "f4": "samples-public/ponglang/f4.ogg",
+  "f5": "samples-public/ponglang/f5.ogg",
+  "g3": "samples-public/ponglang/g3.ogg",
+  "g4": "samples-public/ponglang/g4.ogg",
+  "g5": "samples-public/ponglang/g5.ogg",
+  "gb3": "samples-public/ponglang/gb3.ogg",
+  "gb4": "samples-public/ponglang/gb4.ogg",
+  "gb5": "samples-public/ponglang/gb5.ogg",
+  "d6": "samples-public/ponglang/d6.ogg",
+  "eb6": "samples-public/ponglang/eb6.ogg",
+  "e6": "samples-public/ponglang/e6.ogg"
+ },
+ "klong_hang": [
+  "samples-public/klong_rs/klong_tum_1.ogg",
+  "samples-public/klong_rs/klong_tum_2.ogg",
+  "samples-public/klong_rs/klong_tum_3.ogg",
+  "samples-public/klong_rs/klong_tum_4.ogg"
+ ],
+ "klong_hang_pa": [
+  "samples-public/klong_rs/klong_pa_1.ogg",
+  "samples-public/klong_rs/klong_pa_2.ogg",
+  "samples-public/klong_rs/klong_pa_3.ogg",
+  "samples-public/klong_rs/klong_pa_4.ogg"
+ ],
+ "klong_hang_ghost": [
+  "samples-public/klong_rs/klong_ghost_1.ogg",
+  "samples-public/klong_rs/klong_ghost_2.ogg",
+  "samples-public/klong_rs/klong_ghost_3.ogg",
+  "samples-public/klong_rs/klong_ghost_4.ogg"
+ ],
+ "ramana": [
+  "samples-public/ramana_rs/ramana_tung_1.ogg",
+  "samples-public/ramana_rs/ramana_tung_2.ogg",
+  "samples-public/ramana_rs/ramana_tung_3.ogg",
+  "samples-public/ramana_rs/ramana_tung_4.ogg"
+ ],
+ "ramana_ting": [
+  "samples-public/ramana_rs/ramana_ting_1.ogg",
+  "samples-public/ramana_rs/ramana_ting_2.ogg",
+  "samples-public/ramana_rs/ramana_ting_3.ogg",
+  "samples-public/ramana_rs/ramana_ting_4.ogg"
+ ],
+ "ramana_tak": [
+  "samples-public/ramana_rs/ramana_tak_1.ogg",
+  "samples-public/ramana_rs/ramana_tak_2.ogg",
+  "samples-public/ramana_rs/ramana_tak_3.ogg",
+  "samples-public/ramana_rs/ramana_tak_4.ogg"
+ ],
+ "krap_rs": [
+  "samples-public/krap_rs/krap_1.ogg",
+  "samples-public/krap_rs/krap_2.ogg",
+  "samples-public/krap_rs/krap_3.ogg",
+  "samples-public/krap_rs/krap_4.ogg",
+  "samples-public/krap_rs/krap_5.ogg"
+ ],
+ "haisong_rs": {
+  "d2": [
+   "samples-public/haisong_rs/d2_1.ogg",
+   "samples-public/haisong_rs/d2_2.ogg",
+   "samples-public/haisong_rs/d2_3.ogg",
+   "samples-public/haisong_rs/d2_4.ogg",
+   "samples-public/haisong_rs/d2_5.ogg"
+  ],
+  "eb2": [
+   "samples-public/haisong_rs/eb2_1.ogg",
+   "samples-public/haisong_rs/eb2_2.ogg",
+   "samples-public/haisong_rs/eb2_3.ogg",
+   "samples-public/haisong_rs/eb2_4.ogg",
+   "samples-public/haisong_rs/eb2_5.ogg"
+  ],
+  "e2": [
+   "samples-public/haisong_rs/e2_1.ogg",
+   "samples-public/haisong_rs/e2_2.ogg",
+   "samples-public/haisong_rs/e2_3.ogg",
+   "samples-public/haisong_rs/e2_4.ogg",
+   "samples-public/haisong_rs/e2_5.ogg"
+  ],
+  "f2": [
+   "samples-public/haisong_rs/f2_1.ogg",
+   "samples-public/haisong_rs/f2_2.ogg",
+   "samples-public/haisong_rs/f2_3.ogg",
+   "samples-public/haisong_rs/f2_4.ogg",
+   "samples-public/haisong_rs/f2_5.ogg"
+  ],
+  "gb2": [
+   "samples-public/haisong_rs/gb2_1.ogg",
+   "samples-public/haisong_rs/gb2_2.ogg",
+   "samples-public/haisong_rs/gb2_3.ogg",
+   "samples-public/haisong_rs/gb2_4.ogg",
+   "samples-public/haisong_rs/gb2_5.ogg"
+  ],
+  "g2": [
+   "samples-public/haisong_rs/g2_1.ogg",
+   "samples-public/haisong_rs/g2_2.ogg",
+   "samples-public/haisong_rs/g2_3.ogg",
+   "samples-public/haisong_rs/g2_4.ogg",
+   "samples-public/haisong_rs/g2_5.ogg"
+  ],
+  "ab2": [
+   "samples-public/haisong_rs/ab2_1.ogg",
+   "samples-public/haisong_rs/ab2_2.ogg",
+   "samples-public/haisong_rs/ab2_3.ogg",
+   "samples-public/haisong_rs/ab2_4.ogg",
+   "samples-public/haisong_rs/ab2_5.ogg"
+  ],
+  "a2": [
+   "samples-public/haisong_rs/a2_1.ogg",
+   "samples-public/haisong_rs/a2_2.ogg",
+   "samples-public/haisong_rs/a2_3.ogg",
+   "samples-public/haisong_rs/a2_4.ogg",
+   "samples-public/haisong_rs/a2_5.ogg"
+  ],
+  "bb2": [
+   "samples-public/haisong_rs/bb2_1.ogg",
+   "samples-public/haisong_rs/bb2_2.ogg",
+   "samples-public/haisong_rs/bb2_3.ogg",
+   "samples-public/haisong_rs/bb2_4.ogg",
+   "samples-public/haisong_rs/bb2_5.ogg"
+  ],
+  "b2": [
+   "samples-public/haisong_rs/b2_1.ogg",
+   "samples-public/haisong_rs/b2_2.ogg",
+   "samples-public/haisong_rs/b2_3.ogg",
+   "samples-public/haisong_rs/b2_4.ogg",
+   "samples-public/haisong_rs/b2_5.ogg"
+  ],
+  "c3": [
+   "samples-public/haisong_rs/c3_1.ogg",
+   "samples-public/haisong_rs/c3_2.ogg",
+   "samples-public/haisong_rs/c3_3.ogg",
+   "samples-public/haisong_rs/c3_4.ogg",
+   "samples-public/haisong_rs/c3_5.ogg"
+  ],
+  "db3": [
+   "samples-public/haisong_rs/db3_1.ogg",
+   "samples-public/haisong_rs/db3_2.ogg",
+   "samples-public/haisong_rs/db3_3.ogg",
+   "samples-public/haisong_rs/db3_4.ogg",
+   "samples-public/haisong_rs/db3_5.ogg"
+  ],
+  "d3": [
+   "samples-public/haisong_rs/d3_1.ogg",
+   "samples-public/haisong_rs/d3_2.ogg",
+   "samples-public/haisong_rs/d3_3.ogg",
+   "samples-public/haisong_rs/d3_4.ogg",
+   "samples-public/haisong_rs/d3_5.ogg"
+  ],
+  "eb3": [
+   "samples-public/haisong_rs/eb3_1.ogg",
+   "samples-public/haisong_rs/eb3_2.ogg",
+   "samples-public/haisong_rs/eb3_3.ogg",
+   "samples-public/haisong_rs/eb3_4.ogg",
+   "samples-public/haisong_rs/eb3_5.ogg"
+  ],
+  "e3": [
+   "samples-public/haisong_rs/e3_1.ogg",
+   "samples-public/haisong_rs/e3_2.ogg",
+   "samples-public/haisong_rs/e3_3.ogg",
+   "samples-public/haisong_rs/e3_4.ogg",
+   "samples-public/haisong_rs/e3_5.ogg"
+  ],
+  "f3": [
+   "samples-public/haisong_rs/f3_1.ogg",
+   "samples-public/haisong_rs/f3_2.ogg",
+   "samples-public/haisong_rs/f3_3.ogg",
+   "samples-public/haisong_rs/f3_4.ogg",
+   "samples-public/haisong_rs/f3_5.ogg"
+  ],
+  "gb3": [
+   "samples-public/haisong_rs/gb3_1.ogg",
+   "samples-public/haisong_rs/gb3_2.ogg",
+   "samples-public/haisong_rs/gb3_3.ogg",
+   "samples-public/haisong_rs/gb3_4.ogg",
+   "samples-public/haisong_rs/gb3_5.ogg"
+  ],
+  "g3": [
+   "samples-public/haisong_rs/g3_1.ogg",
+   "samples-public/haisong_rs/g3_2.ogg",
+   "samples-public/haisong_rs/g3_3.ogg",
+   "samples-public/haisong_rs/g3_4.ogg",
+   "samples-public/haisong_rs/g3_5.ogg"
+  ]
+ },
+ "organ": {
+  "f2": [
+   "samples-public/organ_rs/f2.ogg"
+  ],
+  "gb2": [
+   "samples-public/organ_rs/gb2.ogg"
+  ],
+  "g2": [
+   "samples-public/organ_rs/g2.ogg"
+  ],
+  "ab2": [
+   "samples-public/organ_rs/ab2.ogg"
+  ],
+  "a2": [
+   "samples-public/organ_rs/a2.ogg"
+  ],
+  "bb2": [
+   "samples-public/organ_rs/bb2.ogg"
+  ],
+  "b2": [
+   "samples-public/organ_rs/b2.ogg"
+  ],
+  "c3": [
+   "samples-public/organ_rs/c3.ogg"
+  ],
+  "db3": [
+   "samples-public/organ_rs/db3.ogg"
+  ],
+  "d3": [
+   "samples-public/organ_rs/d3.ogg"
+  ],
+  "eb3": [
+   "samples-public/organ_rs/eb3.ogg"
+  ],
+  "e3": [
+   "samples-public/organ_rs/e3.ogg"
+  ],
+  "f3": [
+   "samples-public/organ_rs/f3.ogg"
+  ],
+  "gb3": [
+   "samples-public/organ_rs/gb3.ogg"
+  ],
+  "g3": [
+   "samples-public/organ_rs/g3.ogg"
+  ],
+  "ab3": [
+   "samples-public/organ_rs/ab3.ogg"
+  ],
+  "a3": [
+   "samples-public/organ_rs/a3.ogg"
+  ],
+  "bb3": [
+   "samples-public/organ_rs/bb3.ogg"
+  ],
+  "b3": [
+   "samples-public/organ_rs/b3.ogg"
+  ],
+  "c4": [
+   "samples-public/organ_rs/c4.ogg"
+  ],
+  "db4": [
+   "samples-public/organ_rs/db4.ogg"
+  ],
+  "d4": [
+   "samples-public/organ_rs/d4.ogg"
+  ],
+  "eb4": [
+   "samples-public/organ_rs/eb4.ogg"
+  ],
+  "e4": [
+   "samples-public/organ_rs/e4.ogg"
+  ],
+  "f4": [
+   "samples-public/organ_rs/f4.ogg"
+  ],
+  "gb4": [
+   "samples-public/organ_rs/gb4.ogg"
+  ],
+  "g4": [
+   "samples-public/organ_rs/g4.ogg"
+  ],
+  "ab4": [
+   "samples-public/organ_rs/ab4.ogg"
+  ],
+  "a4": [
+   "samples-public/organ_rs/a4.ogg"
+  ],
+  "bb4": [
+   "samples-public/organ_rs/bb4.ogg"
+  ],
+  "b4": [
+   "samples-public/organ_rs/b4.ogg"
+  ],
+  "c5": [
+   "samples-public/organ_rs/c5.ogg"
+  ],
+  "db5": [
+   "samples-public/organ_rs/db5.ogg"
+  ],
+  "d5": [
+   "samples-public/organ_rs/d5.ogg"
+  ],
+  "eb5": [
+   "samples-public/organ_rs/eb5.ogg"
+  ],
+  "e5": [
+   "samples-public/organ_rs/e5.ogg"
+  ],
+  "f5": [
+   "samples-public/organ_rs/f5.ogg"
+  ],
+  "gb5": [
+   "samples-public/organ_rs/gb5.ogg"
+  ],
+  "g5": [
+   "samples-public/organ_rs/g5.ogg"
+  ],
+  "ab5": [
+   "samples-public/organ_rs/ab5.ogg"
+  ],
+  "a5": [
+   "samples-public/organ_rs/a5.ogg"
+  ],
+  "bb5": [
+   "samples-public/organ_rs/bb5.ogg"
+  ],
+  "b5": [
+   "samples-public/organ_rs/b5.ogg"
+  ],
+  "c6": [
+   "samples-public/organ_rs/c6.ogg"
+  ]
+ },
+ "lead": {
+  "a2": [
+   "samples-electro/lead/a2.ogg"
+  ],
+  "c3": [
+   "samples-electro/lead/c3.ogg"
+  ],
+  "d#3": [
+   "samples-electro/lead/ds3.ogg"
+  ],
+  "f#3": [
+   "samples-electro/lead/fs3.ogg"
+  ],
+  "a3": [
+   "samples-electro/lead/a3.ogg"
+  ],
+  "c4": [
+   "samples-electro/lead/c4.ogg"
+  ],
+  "d#4": [
+   "samples-electro/lead/ds4.ogg"
+  ],
+  "f#4": [
+   "samples-electro/lead/fs4.ogg"
+  ],
+  "a4": [
+   "samples-electro/lead/a4.ogg"
+  ],
+  "c5": [
+   "samples-electro/lead/c5.ogg"
+  ],
+  "d#5": [
+   "samples-electro/lead/ds5.ogg"
+  ],
+  "f#5": [
+   "samples-electro/lead/fs5.ogg"
+  ],
+  "a5": [
+   "samples-electro/lead/a5.ogg"
+  ],
+  "c6": [
+   "samples-electro/lead/c6.ogg"
+  ],
+  "d#6": [
+   "samples-electro/lead/ds6.ogg"
+  ]
+ },
+ "fuzz": {
+  "a2": [
+   "samples-electro/fuzz/a2.ogg"
+  ],
+  "c3": [
+   "samples-electro/fuzz/c3.ogg"
+  ],
+  "d#3": [
+   "samples-electro/fuzz/ds3.ogg"
+  ],
+  "f#3": [
+   "samples-electro/fuzz/fs3.ogg"
+  ],
+  "a3": [
+   "samples-electro/fuzz/a3.ogg"
+  ],
+  "c4": [
+   "samples-electro/fuzz/c4.ogg"
+  ],
+  "d#4": [
+   "samples-electro/fuzz/ds4.ogg"
+  ],
+  "f#4": [
+   "samples-electro/fuzz/fs4.ogg"
+  ],
+  "a4": [
+   "samples-electro/fuzz/a4.ogg"
+  ],
+  "c5": [
+   "samples-electro/fuzz/c5.ogg"
+  ],
+  "d#5": [
+   "samples-electro/fuzz/ds5.ogg"
+  ],
+  "f#5": [
+   "samples-electro/fuzz/fs5.ogg"
+  ],
+  "a5": [
+   "samples-electro/fuzz/a5.ogg"
+  ],
+  "c6": [
+   "samples-electro/fuzz/c6.ogg"
+  ],
+  "d#6": [
+   "samples-electro/fuzz/ds6.ogg"
+  ]
+ },
+ "lofi": {
+  "a2": [
+   "samples-electro/lofi/a2.ogg"
+  ],
+  "c3": [
+   "samples-electro/lofi/c3.ogg"
+  ],
+  "d#3": [
+   "samples-electro/lofi/ds3.ogg"
+  ],
+  "f#3": [
+   "samples-electro/lofi/fs3.ogg"
+  ],
+  "a3": [
+   "samples-electro/lofi/a3.ogg"
+  ],
+  "c4": [
+   "samples-electro/lofi/c4.ogg"
+  ],
+  "d#4": [
+   "samples-electro/lofi/ds4.ogg"
+  ],
+  "f#4": [
+   "samples-electro/lofi/fs4.ogg"
+  ],
+  "a4": [
+   "samples-electro/lofi/a4.ogg"
+  ],
+  "c5": [
+   "samples-electro/lofi/c5.ogg"
+  ],
+  "d#5": [
+   "samples-electro/lofi/ds5.ogg"
+  ],
+  "f#5": [
+   "samples-electro/lofi/fs5.ogg"
+  ],
+  "a5": [
+   "samples-electro/lofi/a5.ogg"
+  ],
+  "c6": [
+   "samples-electro/lofi/c6.ogg"
+  ],
+  "d#6": [
+   "samples-electro/lofi/ds6.ogg"
+  ]
+ },
+ "sub808": {
+  "c1": [
+   "samples-electro/sub808/c1.ogg"
+  ],
+  "d#1": [
+   "samples-electro/sub808/ds1.ogg"
+  ],
+  "f#1": [
+   "samples-electro/sub808/fs1.ogg"
+  ],
+  "a1": [
+   "samples-electro/sub808/a1.ogg"
+  ],
+  "c2": [
+   "samples-electro/sub808/c2.ogg"
+  ],
+  "d#2": [
+   "samples-electro/sub808/ds2.ogg"
+  ],
+  "f#2": [
+   "samples-electro/sub808/fs2.ogg"
+  ],
+  "a2": [
+   "samples-electro/sub808/a2.ogg"
+  ],
+  "c3": [
+   "samples-electro/sub808/c3.ogg"
+  ]
+ },
+ "tr808_bd": [
+  "samples-electro/tr808/bd.ogg"
+ ],
+ "tr808_sd": [
+  "samples-electro/tr808/sd.ogg"
+ ],
+ "tr808_hh": [
+  "samples-electro/tr808/hh.ogg"
+ ],
+ "tr808_oh": [
+  "samples-electro/tr808/oh.ogg"
+ ],
+ "tr808_cp": [
+  "samples-electro/tr808/cp.ogg"
+ ],
+ "tr808_rim": [
+  "samples-electro/tr808/rim.ogg"
+ ],
+ "tr808_lt": [
+  "samples-electro/tr808/lt.ogg"
+ ],
+ "tr808_mt": [
+  "samples-electro/tr808/mt.ogg"
+ ],
+ "tr808_ht": [
+  "samples-electro/tr808/ht.ogg"
+ ],
+ "tr808_cr": [
+  "samples-electro/tr808/cr.ogg"
+ ],
+ "tr909_bd": [
+  "samples-electro/tr909/bd.ogg"
+ ],
+ "tr909_sd": [
+  "samples-electro/tr909/sd.ogg"
+ ],
+ "tr909_hh": [
+  "samples-electro/tr909/hh.ogg"
+ ],
+ "tr909_oh": [
+  "samples-electro/tr909/oh.ogg"
+ ],
+ "tr909_cp": [
+  "samples-electro/tr909/cp.ogg"
+ ],
+ "tr909_rim": [
+  "samples-electro/tr909/rim.ogg"
+ ],
+ "tr909_lt": [
+  "samples-electro/tr909/lt.ogg"
+ ],
+ "tr909_mt": [
+  "samples-electro/tr909/mt.ogg"
+ ],
+ "tr909_ht": [
+  "samples-electro/tr909/ht.ogg"
+ ],
+ "tr909_cr": [
+  "samples-electro/tr909/cr.ogg"
+ ],
+ "kit80_bd": [
+  "samples-electro/kit80/bd.ogg"
+ ],
+ "kit80_sd": [
+  "samples-electro/kit80/sd.ogg"
+ ],
+ "kit80_hh": [
+  "samples-electro/kit80/hh.ogg"
+ ],
+ "kit80_oh": [
+  "samples-electro/kit80/oh.ogg"
+ ],
+ "kit80_cp": [
+  "samples-electro/kit80/cp.ogg"
+ ],
+ "kit80_rim": [
+  "samples-electro/kit80/rim.ogg"
+ ],
+ "kit80_lt": [
+  "samples-electro/kit80/lt.ogg"
+ ],
+ "kit80_mt": [
+  "samples-electro/kit80/mt.ogg"
+ ],
+ "kit80_ht": [
+  "samples-electro/kit80/ht.ogg"
+ ],
+ "kit80_cr": [
+  "samples-electro/kit80/cr.ogg"
+ ],
+ "hard_bd": [
+  "samples-electro/hard/bd.ogg"
+ ],
+ "hard_sd": [
+  "samples-electro/hard/sd.ogg"
+ ],
+ "hard_hh": [
+  "samples-electro/hard/hh.ogg"
+ ],
+ "hard_oh": [
+  "samples-electro/hard/oh.ogg"
+ ],
+ "hard_cp": [
+  "samples-electro/hard/cp.ogg"
+ ],
+ "hard_rim": [
+  "samples-electro/hard/rim.ogg"
+ ],
+ "hard_lt": [
+  "samples-electro/hard/lt.ogg"
+ ],
+ "hard_mt": [
+  "samples-electro/hard/mt.ogg"
+ ],
+ "hard_ht": [
+  "samples-electro/hard/ht.ogg"
+ ],
+ "hard_cr": [
+  "samples-electro/hard/cr.ogg"
+ ],
+ "impact": [
+  "samples-electro/fx/impact.ogg"
+ ],
+ "space_room": [
+  "places/room.wav"
+ ],
+ "space_warehouse": [
+  "places/warehouse.wav"
+ ]
+}

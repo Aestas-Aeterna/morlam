@@ -1,0 +1,13 @@
+// so solo (lai noi)
+// The so is a two-string bowed fiddle that answers the singer. One bow can play several notes:
+// notes in ( ) share one bow; each note picks one of three ways to start, and the volume rises and falls naturally.
+
+setcpm(96/4)
+lai('noi')              // lai noi: 1=D 2=F 3=G 4=A 5=C
+
+const open  = '1 _ _ _  2 3 _ 2  1 _ ~ ~  5- _ 1 _  '      // long notes, bowed slowly
+const two   = '3 _ _ 2  3 5 _ 3  2 _ _ _  ~ ~ ~ ~  '        // one full sentence, then space
+const three = '5 _ 6 5  3 _ 2 3  5 _ _ 3  2 _ 1 _  '
+const close = '(23) 2 1 _  5- _ _ _  1 _ _ _  _ _ ~ ~  '    // (23): two notes in one bow
+
+so.play(open + two + three + close)

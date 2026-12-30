@@ -1,0 +1,13 @@
+// pong lang solo (lai yai)
+// The pong lang is a hanging log xylophone that loves fast 16th notes (four characters in a group = four notes in a beat).
+// Long notes turn into rolls automatically, and long notes on the beat are doubled in octaves with both mallets.
+
+setcpm(128/4)
+lai('yai')              // lai yai: 1=A 2=C 3=D 4=E 5=G
+
+const run   = '1235 3532 1 _  5653 2321 2 _  '              // a fast run into a long note (rolled automatically)
+const walk  = '3 5 6 5  3 2 1 _  ~ 1 2 3  5 _ _ _  '        // one note a beat, then hold for four beats
+const again = '6565 3532 1 _  _ ~ ~ ~  '                     // run, then stop
+const close = '1 2 3 5  3 2 1 _  1 _ _ _  ~ ~ ~ ~  '
+
+ponglang.play(run + walk + again + close)

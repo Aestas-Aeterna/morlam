@@ -1,0 +1,14 @@
+{
+ "hook": "d5 ~ g4 f5  d5 ~ bb4 g5  f5 bb5 c5 f5  d5 ~ f4 eb5  d5 ~ g4 f5  d5 ~ bb4 g5  f5 bb5 c5 f5  d5 ~ ~ ~",
+ "hook_a": "d5 ~ g4 f5  d5 ~ bb4 g5",
+ "hook_about": "觀察每小節的第一拍：八小節中有六小節從 `d5` 開始。",
+ "hook_leap": "`g4` 到 `f5`、`f5` 到 `bb5`，都是大幅的跳動。",
+ "intro": "d#4a#4b4c#5 f#4g#4d#4f#4 g#4a#4f#4g#4 c#5g#4a#4g#4  d#4a#4b4c#5 f#4g#4d#4f#4 g#4a#4f#4g#4 c#5g#4a#4g#4  b3a#4b4c#5 f#4g#4b3f#4 g#4a#4f#4g#4 c#5g#4a#4g#4  b3a#4b4c#5 f#4g#4b3f#4 g#4a#4f#4g#4 c#5g#4a#4g#4  d#4a#4b4c#5 f#4g#4d#4f#4 g#4a#4f#4g#4 c#5g#4a#4g#4  d#4a#4b4c#5 f#4g#4d#4f#4 g#4a#4f#4g#4 c#5g#4a#4g#4  b3a#4b4c#5 f#4g#4b3f#4 g#4a#4f#4g#4 c#5g#4a#4g#4  b3a#4b4c#5 f#4g#4b3f#4 g#4a#4f#4g#4 c#5c#5c#5c#5",
+ "drop": "~c#5d5e5 ~b4f#4a4 ~c#5a4b4 ~b4c#5b4  ~c#5d5e5 ~b4d4a4 ~c#5a4b4 ~b4c#5c#5  ~c#5d5e5 ~b4f#4a4 ~c#5a4b4 ~b4c#5b4  ~c#5d5e5 ~b4d4a4 ~c#5a4b4 ~b4b4b4  ~c#5d5e5 ~b4f#4a4 ~c#5a4b4 ~b4c#5c#5  ~c#5d5e5 ~b4d4a4 ~c#5a4b4 ~b4c#5c#5  ~c#5d5e5 ~b4f#4a4 ~c#5a4b4 ~b4c#5b4  ~c#5d5e5 ~b4d4a4 ~c#5a4b4 ~c#5c#5_",
+ "drop_a": "~c#5d5e5 ~b4f#4a4 ~c#5a4b4 ~b4c#5b4  ~c#5d5e5 ~b4d4a4 ~c#5a4b4 ~b4c#5c#5",
+ "bass808": "~f#2~f#2 ~~f#2_ ~~f#2_ ~f#2a2_  ~d3~d3 ~~d3_ ~~d3_ ~d3~~  ~b2~b2 ~~b2_ ~~b2_ ~b2f#2_  ~c#3~c#3 ~~d3_ ~~d3_ ~~~~",
+ "verse": "~ ~~c#5c#5 c#5~~~ b4_~~  b4_~~ b4~b4~ c#5_~~ a4_~~  ~ ~~a4~ c#5~~~ b4_  ~b4~~ b4~~~ c#5c#5~~ a4_~~  ~ ~~~e5 _~b4_ c#5b4~~  ~ ~ ~b4_c#5 b4_a4~  ~c#5d#5d5 ~e5e5e5 ~e5d5_ ~  ~~b4~ c#5~c#5b4 c#5_c#5_ _",
+ "bright": "開頭使用 `a#4`。到了 drop，這個音降低半音，變成 `a4`，整首歌就由亮變暗。",
+ "intro_a": "d#4a#4b4c#5 f#4g#4d#4f#4 g#4a#4f#4g#4 c#5g#4a#4g#4",
+ "drop_filled": "a4c#5d5e5 a4b4f#4a4 a4c#5a4b4 a4b4c#5b4  a4c#5d5e5 a4b4d4a4 a4c#5a4b4 a4b4c#5c#5"
+}

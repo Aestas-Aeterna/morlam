@@ -1,0 +1,31 @@
+// A techno track with a sung hook (original lyric), 134 BPM
+// The words are sung on the beat: setcpm() and lai() decide the timing and the pitch, so you can change them freely.
+// The studio renders each sung line once (about 15 s), keeps it, and plays it in time from then on.
+
+setcpm(134/4)
+lai('yai')
+
+// lyrics: one line = one sung phrase; words are split into syllables for you (after = af·ter).
+// melody: one line per lyric line, one note per syllable, _ holds, ~ breathes, (56) sings one syllable over two notes
+const hook = sing(`
+  we move after dark
+  city lights alive
+`, `
+  1 1 3 5  6 _ ~ ~
+  5 5 3 2  (12) _ ~ ~
+`)
+
+// ── modules ──
+function technoKit(level) {
+  return stack(kick.groove('four'), hat.groove('offbeat'), clap.groove('backbeat')).gain(level)
+}
+function isanTop() {
+  return stack(ching.groove('chingchap'), ponglang.play('1 3 5 3  6 5 3 2').gain(.5))
+}
+
+// ── the track: add the lines one at a time, put _ in front of a name to mute it ──
+kit:    technoKit(slider(.9, 0, 1))
+bass:   acid.play('1 1 ~ 1  5- 1 ~ 3').lpf(1029)
+top:    isanTop()
+vocal:  hook.room(.3).delay(.25)                                   // the hook as sung
+chops: hook.syllable('0 0 ~ 2  3 3 ~ 4').lastOf(4, 'ply').room(.4) // cut on the syllables: "we we · af ter ter · dark"

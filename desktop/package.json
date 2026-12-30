@@ -1,0 +1,32 @@
+{
+  "name": "morlam-desktop",
+  "productName": "Morlam",
+  "version": "1.0.0",
+  "description": "Morlam studio: a blue editor for Isan x techno live coding",
+  "main": "main.js",
+  "license": "AGPL-3.0-or-later",
+  "author": "Aestas-Aeterna",
+  "homepage": "https://github.com/Aestas-Aeterna/morlam",
+  "private": true,
+  "scripts": {
+    "stage": "node tools/stage.mjs",
+    "start": "npm run stage && electron .",
+    "dist:win": "npm run stage && electron-builder --win nsis zip --x64 --publish never",
+    "dist:linux": "npm run stage && electron-builder --linux AppImage tar.gz --x64 --publish never"
+  },
+  "dependencies": { "fflate": "^0.8.2" },
+  "devDependencies": { "electron": "45.8.2", "electron-builder": "26.17.0" },
+  "build": {
+    "appId": "org.morlam.studio",
+    "publish": null,
+    "productName": "Morlam",
+    "files": ["main.js", "preload.js", "package.json", "icon.png"],
+    "extraResources": [{ "from": "app-res", "to": "app-res" }],
+    "fileAssociations": [{ "ext": "morlam", "name": "Morlam code", "description": "Morlam live-coding file", "role": "Editor", "mimeType": "text/x-morlam" }],
+    "win": { "icon": "build/icon.ico", "artifactName": "Morlam-${version}-win-x64.${ext}" },
+    "nsis": {"oneClick": false, "perMachine": false, "allowToChangeInstallationDirectory": true, "artifactName": "Morlam-Setup-${version}.exe"},
+    "linux": { "category": "AudioVideo", "icon": "build/icon.png", "artifactName": "Morlam-${version}-linux-x64.${ext}" },
+    "electronLanguages": ["en-US", "zh-TW", "th"],
+    "directories": { "output": "release", "buildResources": "build" }
+  }
+}

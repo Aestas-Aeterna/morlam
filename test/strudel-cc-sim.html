@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><title>strudel.cc 模擬</title>
+<script src="https://unpkg.com/@strudel/web@1.4.0/dist/index.js"></script>
+<script>
+// 模擬 strudel.cc：只有 Strudel，沒有 Morlam playground；程式碼經過同一個轉譯器
+initStrudel({ audioContext: new AudioContext(), onEvalError: (e) => { window.__err = e; } }).then(() => { window.__ready = true; });
+</script>

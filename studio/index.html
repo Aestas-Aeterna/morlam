@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>morlam</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<main id="ed" aria-label="code"></main>
+<pre id="out" aria-live="polite"></pre>
+<label id="cmd"><span>morlam ›</span><input id="cmdin" spellcheck="false" autocomplete="off" aria-label="command" placeholder="stop · play · open · save · help"></label>
+<footer id="bar"><span id="file">untitled.morlam</span><span id="state">loading</span><span id="voice"></span><span id="keys">F1 shortcuts</span></footer>
+<div id="help" hidden>
+<pre>morlam studio
+
+Ctrl+Enter    play / update
+Tab           take the suggested name (instruments, actions after a dot)
+Ctrl+Space    show suggestions
+Ctrl+C        stop (when nothing is selected; with a selection it copies)
+Ctrl+.        stop
+Ctrl+`        go to the command line, then type a command and Enter:
+                stop  play  open  save  save as  new  clear  help
+                explain  code  about  convert
+                about all          every source and license
+                voice install      how to get the singing voice for sing() (once)
+                voice page         open the voice's download page
+                voice import       install the voice zip you downloaded (or: voice import path\to\file.zip)
+                voice              voice credits and terms
+                voice remove old   delete old voices and lines sung before an update
+Alt+←/→       move the slider() on this line (Alt+Shift: bigger steps)
+Ctrl+O        open a .morlam file (or drop it on the window)
+Ctrl+S        save        Ctrl+Shift+S  save as
+Ctrl+N        new file
+Ctrl+E        explain what is playing
+Ctrl+Shift+E  show the equivalent Strudel code
+Ctrl+L        clear the messages below
+Ctrl+B        visuals on / off
+Ctrl+T        tap a sung line's rhythm: cursor in sing(…), then Space per syllable
+F1 / Esc      show / hide this help</pre>
+</div>
+<script>
+window.__out = (t, kind) => {
+  const o = document.getElementById('out'); if (!o) return;
+  const line = document.createElement('div');
+  line.className = kind || '';
+  line.textContent = t;
+  o.append(line);
+  while (o.childElementCount > 200) o.firstChild.remove();
+  o.scrollTop = o.scrollHeight;
+};
+addEventListener('unhandledrejection', (e) => window.__out('✗ ' + (e.reason && e.reason.message || e.reason), 'err'));
+</script>
+<script src="/strudel/web.js"></script>
+<script src="voice.js"></script>
+<script type="module" src="studio.js"></script>
+</body>
+</html>

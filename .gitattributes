@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.ogg binary
+*.mp3 binary
+*.wav binary
+*.wasm binary
+*.woff2 binary
+studio/vendor/** linguist-vendored
+dist/** linguist-generated
+site/clips export-ignore

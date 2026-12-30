@@ -1,0 +1,10 @@
+// hai song solo (lai yai)
+// Hai song is a clay jar you blow across for a bass note; it plays the root of the band. Few notes, lots of space.
+
+setcpm(128/4)
+lai('yai')              // lai yai: 1=A 2=C 3=D 4=E 5=G
+
+const root = '1 ~ 1 ~  5- ~ 5- ~  1 ~ ~ 1  2 ~ 1 ~  '      // one hit a beat, gaps in between
+const walk = '1 _ ~ 3  2 ~ 1 ~  5- _ _ ~  1 ~ ~ ~  '
+
+haisong.play(root + walk)

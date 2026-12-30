@@ -1,0 +1,46 @@
+{
+  "name": "morlam",
+  "version": "1.0.0",
+  "description": "A live-coding language for Isan (northeast Thai) music and techno, built on Strudel",
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "author": "Aestas-Aeterna",
+  "repository": { "type": "git", "url": "git+https://github.com/Aestas-Aeterna/morlam.git" },
+  "homepage": "https://aestas-aeterna.github.io/morlam/",
+  "keywords": ["live-coding", "algorave", "strudel", "isan", "morlam", "music", "techno"],
+  "private": true,
+  "engines": { "node": ">=18" },
+  "main": "src/morlam.mjs",
+  "bin": { "morlam": "bin/morlam.mjs" },
+  "exports": {
+    ".": "./src/morlam.mjs",
+    "./server": "./server.mjs",
+    "./playing": "./src/playing.mjs",
+    "./node": "./src/node-run.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": ["src/", "studio/", "sounds/", "dist/", "bin/", "docs/", "server.mjs", "examples/", "tools/convert.mjs", "LICENSE", "CREDITS.md"],
+  "scripts": {
+    "start": "node bin/morlam.mjs",
+    "test": "node test/verify.mjs && node test/engine.mjs && node test/lessons.mjs && node test/equivalence.mjs && node test/examples.mjs && node test/solos.mjs && node test/strudel-names.mjs && node test/voice/suite.mjs --core",
+    "test:browser": "node test/studio.mjs && node test/play.mjs && node test/studio-view.mjs && node test/strudel-cc.mjs && node test/playing-strudel.mjs && node test/electro-range.mjs && node test/space-browser.mjs && node test/engine-browser.mjs && node test/fade-browser.mjs",
+    "build": "node tools/build-strudel-cc.mjs && node tools/build-strudel-cc.mjs --full && node tools/build-strudel-cc.mjs --playing",
+    "site": "node site/build.mjs",
+    "site:serve": "node site/serve.mjs",
+    "site:test": "node site/test.mjs --play && node site/test-studio.mjs"
+  },
+  "dependencies": {
+    "@strudel/core": "1.3.0",
+    "@strudel/mini": "1.3.0",
+    "@strudel/transpiler": "1.3.0",
+    "@strudel/web": "1.4.0"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.2",
+    "esbuild": "^0.24.2",
+    "escodegen": "^2.1.0",
+    "marked": "^15.0.0",
+    "puppeteer-core": "^23.0.0",
+    "sval": "0.6.12"
+  }
+}

@@ -1,0 +1,8 @@
+// khong: gong
+// In the band the gong marks sections: strike it once and let it ring.
+// A long note (1 _ _ _) lets the gong ring on; 1:shake is a roll.
+
+setcpm(100/4)
+lai('yai')              // lai yai: 1=A 2=C 3=D 4=E 5=G
+
+khong.play('1 _ _ _  ~ ~ ~ ~  5- _ _ _  ~ ~ ~ ~  1 ~ 1 ~  4- _ _ _  1:shake _ _ _  ~ ~ ~ ~ ')   // 5- and 4- are an octave down

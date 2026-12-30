@@ -1,0 +1,11 @@
+// ramana (รำมะนา): frame drum of lam phloen and lam tad
+// "tung" is the open low stroke, "ting" the ringing open stroke near the rim, "tak" the slap.
+// Write the rhythm with the syllables; UPPERCASE is an accent.
+
+setcpm(128/4)
+
+song(
+  section('lam phloen', 4, ramana.groove('phloen')),
+  section('lam tad', 4, ramana.groove('tad')),
+  section('my own', 4, ramana.hit('TUNG ~ ting ~  tak ting ~ ting  TUNG ~ ting tak  [tak tak] ting TAK ~')),
+)

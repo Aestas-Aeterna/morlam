@@ -1,0 +1,15 @@
+// Plays a song on a slowed computer, drags its first two sliders, then edits and re-runs it: node test/measure/live-edit.mjs . song.morlam slower
+import puppeteer from 'puppeteer-core'; import fs from 'node:fs'; import path from 'node:path';
+const [lang,song,thr]=process.argv.slice(2); const { startStudio } = await import(path.resolve(lang,'server.mjs')); const { url, close } = await startStudio({ port: 0 });
+const b=await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--autoplay-policy=no-user-gesture-required'],defaultViewport:{width:1280,height:780}}); const pg=await b.newPage(); const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let skip=0,late=0,loading=0; const errs={}; pg.on('pageerror',e=>errs[e.message]=1); pg.on('console',m=>{const t=m.text(); if(/skip query/.test(t))skip++; else if(/in the past/.test(t))late++; else if(/still loading/.test(t))loading++; else if(/rror/.test(t))errs[t.slice(0,110)]=1});
+await pg.evaluateOnNewDocument(()=>{ let f; Object.defineProperty(window,'initStrudel',{get:()=>f,set:(v)=>{f=(o)=>v(o).then(r=>{window.__repl=r;return r});},configurable:true}); window.__fr=0; const t=()=>{window.__fr++;requestAnimationFrame(t)};requestAnimationFrame(t)});
+await pg.goto(url); await pg.waitForFunction('window.__ready===true',{timeout:60000}); if(+thr>1) await pg.emulateCPUThrottling(+thr);
+const phase=async(name,f)=>{ skip=late=loading=0; const a=await pg.evaluate(()=>{if(window.__engine)__engine.waits=0;const p=getAudioContext().playbackStats;return[p.underrunEvents,p.underrunDuration,__fr,performance.now()]}); await f(); const z=await pg.evaluate(()=>{const p=getAudioContext().playbackStats;return[p.underrunEvents,p.underrunDuration,__fr,performance.now(),window.__engine?.waits]}); console.log(path.basename(lang),'x'+thr,name.padEnd(12),'dropped',skip+late,'loading',loading,'waits',z[4],'cuts',z[0]-a[0],'fps',(1000*(z[2]-a[2])/(z[3]-a[3])).toFixed(0)); };
+const code=fs.readFileSync(song,'utf8'); const err=await pg.evaluate(async c=>{__studio.editor.set(c);await __studio.run();const s=__repl.scheduler;s.checkpoint={cycles:8,seconds:s.clock.getPhase()};s.lastEnd=8;s.num_ticks_since_checkpoint=0;return String(window.__evalError?.message??'')},code); if(err)console.log('ERR',err);
+await sleep(6000); await phase('playing',()=>sleep(5000));
+await phase('drag slider',()=>pg.evaluate(async()=>{const S=globalThis.__morlamSliders??={};const k=Object.keys(S);window.__k=k;for(let i=0;i<80;i++){S[k[0]]=3000+i*100;if(k[1])S[k[1]]=2+i*.15;await new Promise(r=>setTimeout(r,50))}}));
+const cdp=await pg.createCDPSession(); if(process.env.P){await cdp.send('Profiler.enable');await cdp.send('Profiler.start')}
+await phase('edit+rerun',async()=>{for(let i=0;i<4;i++){await pg.evaluate(async(c)=>{__studio.editor.set(c);await __studio.run()},code + '\n// ' + i);await sleep(1300)}});
+if(process.env.P)fs.writeFileSync(process.env.P,JSON.stringify((await cdp.send('Profiler.stop')).profile));
+console.log('sliders',await pg.evaluate(()=>JSON.stringify(window.__k)),'errors',JSON.stringify(errs)); await b.close(); await close(); process.exit(0);

@@ -1,0 +1,11 @@
+// Isan percussion together
+// All the percussion at once: ching keeps the pulse, klong drives the rhythm, krap adds color, the big cymbals mark phrases.
+
+setcpm(124/4)
+
+stack(
+  ching.groove('chingchap'),
+  klong.groove('basic').fill(4),
+  krap.groove('offbeat').gain(.5),
+  chapyai.groove('phrase'),
+)

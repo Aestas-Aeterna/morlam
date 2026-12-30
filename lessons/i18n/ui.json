@@ -1,0 +1,726 @@
+{
+ "播放": {
+  "en": "Play",
+  "th": "เล่น"
+ },
+ "停": {
+  "en": "Stop",
+  "th": "หยุด"
+ },
+ "聽": {
+  "en": "Play",
+  "th": "ฟัง"
+ },
+ "暫停": {
+  "en": "Pause",
+  "th": "พัก"
+ },
+ "播放位置": {
+  "en": "Position",
+  "th": "ตำแหน่งที่เล่น"
+ },
+ "改改看": {
+  "en": "Edit",
+  "th": "แก้โค้ด"
+ },
+ "複製": {
+  "en": "Copy",
+  "th": "คัดลอก"
+ },
+ "已複製": {
+  "en": "Copied",
+  "th": "คัดลอกแล้ว"
+ },
+ "回到原本": {
+  "en": "Reset",
+  "th": "กลับเป็นแบบเดิม"
+ },
+ "存檔": {
+  "en": "Save",
+  "th": "บันทึก"
+ },
+ "放進我寫的旋律和鼓": {
+  "en": "Use my tune and drums",
+  "th": "ใส่ทำนองและกลองของฉัน"
+ },
+ "可以改的程式": {
+  "en": "Code you can change",
+  "th": "โค้ดที่แก้ได้"
+ },
+ "節奏圖": {
+  "en": "Rhythm picture",
+  "th": "รูปจังหวะ"
+ },
+ "記號": {
+  "en": "Signs",
+  "th": "เครื่องหมาย"
+ },
+ "空格": {
+  "en": "space",
+  "th": "เว้นวรรค"
+ },
+ "刪掉一個": {
+  "en": "Delete one",
+  "th": "ลบหนึ่งตัว"
+ },
+ "答案": {
+  "en": "Answer",
+  "th": "เฉลย"
+ },
+ "全部的課": {
+  "en": "All lessons",
+  "th": "บทเรียนทั้งหมด"
+ },
+ "關閉": {
+  "en": "Close",
+  "th": "ปิด"
+ },
+ "跳到課文": {
+  "th": "ข้ามไปที่เนื้อหา",
+  "en": "Skip to content"
+ },
+ "語言": {
+  "en": "Language",
+  "th": "ภาษา"
+ },
+ "前後課": {
+  "en": "Previous and next lesson",
+  "th": "บทก่อนหน้าและบทถัดไป"
+ },
+ "第 {0} 課，共 {1} 課": {
+  "en": "Lesson {0} of {1}",
+  "th": "บทที่ {0} จาก {1}"
+ },
+ "上一課": {
+  "en": "Previous",
+  "th": "บทก่อนหน้า"
+ },
+ "下一課": {
+  "en": "Next",
+  "th": "บทถัดไป"
+ },
+ "下一個部分": {
+  "en": "Next part",
+  "th": "ภาคถัดไป"
+ },
+ "：": {
+  "en": ": ",
+  "th": ": "
+ },
+ "繼續上次：{0}": {
+  "en": "Continue: {0}",
+  "th": "เรียนต่อ: {0}"
+ },
+ "課程": {
+  "en": "course",
+  "th": "คอร์ส"
+ },
+ "再試一次": {
+  "en": "Try again",
+  "th": "ลองอีกครั้ง"
+ },
+ "第 {0} 行": {
+  "en": "Line {0}",
+  "th": "บรรทัดที่ {0} "
+ },
+ "有兩行都叫 {0}，所以只聽得到後面那一行。換一個名字就好。": {
+  "en": "Two lines are called {0}, so you only hear the later one. Give one of them another name.",
+  "th": "มีสองบรรทัดชื่อ {0} เหมือนกัน จึงได้ยินแค่บรรทัดหลัง เปลี่ยนชื่อบรรทัดหนึ่งก็พอ"
+ },
+ "有一行沒有取名字，所以有人沒出聲。每一行前面都加上名字，像 drum: 。": {
+  "en": "One line has no name, so something is silent. Put a name in front of every line, like drum: .",
+  "th": "มีบรรทัดที่ยังไม่ได้ตั้งชื่อ บางเสียงจึงไม่ดัง ใส่ชื่อไว้หน้าทุกบรรทัด เช่น drum:"
+ },
+ "旋律": {
+  "en": "tune",
+  "th": "ทำนอง"
+ },
+ "鼓": {
+  "en": "drums",
+  "th": "กลอง"
+ },
+ "和": {
+  "en": " and ",
+  "th": "และ"
+ },
+ "大鼓": {
+  "en": "The kick",
+  "th": "กลองคิก"
+ },
+ "小鼓": {
+  "en": "The snare",
+  "th": "สแนร์"
+ },
+ "拍手": {
+  "en": "The clap",
+  "th": "เสียงตบมือ"
+ },
+ "hat ": {
+  "en": "The hi-hat",
+  "th": "ไฮแฮต"
+ },
+ "長鼓": {
+  "en": "The long drum",
+  "th": "กลองหาง"
+ },
+ "扁鼓": {
+  "en": "The frame drum",
+  "th": "รำมะนา"
+ },
+ "小鈸": {
+  "en": "The ching",
+  "th": "ฉิ่ง"
+ },
+ "木板": {
+  "en": "The krap",
+  "th": "กรับ"
+ },
+ "大鈸": {
+  "en": "The big cymbals",
+  "th": "ฉาบใหญ่"
+ },
+ "大鼓 kick": {
+  "en": "kick",
+  "th": "กลองคิก kick"
+ },
+ "小鼓 snare": {
+  "en": "snare",
+  "th": "สแนร์ snare"
+ },
+ "拍手 clap": {
+  "en": "clap",
+  "th": "ตบมือ clap"
+ },
+ "長鼓 klong": {
+  "en": "long drum klong",
+  "th": "กลองหาง klong"
+ },
+ "扁鼓 ramana": {
+  "en": "drum ramana",
+  "th": "รำมะนา ramana"
+ },
+ "小鈸 ching": {
+  "en": "ching",
+  "th": "ฉิ่ง ching"
+ },
+ "木板 krap": {
+  "en": "clappers krap",
+  "th": "กรับ krap"
+ },
+ "大鈸 chapyai": {
+  "en": "chapyai",
+  "th": "ฉาบใหญ่ chapyai"
+ },
+ "phin": {
+  "en": "phin",
+  "th": "พิณ phin"
+ },
+ "電 phin": {
+  "en": "electric phin",
+  "th": "พิณไฟฟ้า phinelec"
+ },
+ "khaen": {
+  "en": "khaen",
+  "th": "แคน khaen"
+ },
+ "so": {
+  "en": "so",
+  "th": "ซอ so"
+ },
+ "wot": {
+  "en": "wot",
+  "th": "โหวด wot"
+ },
+ "ponglang": {
+  "en": "ponglang",
+  "th": "โปงลาง ponglang"
+ },
+ "hat": {
+  "en": "hi-hat",
+  "th": "ไฮแฮต hat"
+ },
+ "低音 haisong": {
+  "en": "bass haisong",
+  "th": "ไหซอง haisong"
+ },
+ "鑼 khong": {
+  "en": "gong khong",
+  "th": "ฆ้อง khong"
+ },
+ "低音 sawbass": {
+  "en": "bass sawbass",
+  "th": "เบส sawbass"
+ },
+ "低音 sub808": {
+  "en": "bass sub808",
+  "th": "เบส sub808"
+ },
+ "旋律 hollow": {
+  "en": "tune hollow",
+  "th": "ทำนอง hollow"
+ },
+ "長音 strings": {
+  "en": "pad strings",
+  "th": "แพด strings"
+ },
+ "粗糙 fuzz": {
+  "en": "rough fuzz",
+  "th": "เสียงแตก fuzz"
+ },
+ "旋律 lead": {
+  "en": "tune lead",
+  "th": "ทำนอง lead"
+ },
+ "風聲 riser": {
+  "en": "whoosh riser",
+  "th": "เสียงลม riser"
+ },
+ "大鈸 crash": {
+  "en": "cymbal crash",
+  "th": "แครช crash"
+ },
+ "唱 voice": {
+  "en": "voice",
+  "th": "เสียงร้อง voice"
+ },
+ "Morlam language 教程": {
+  "en": "Morlam language Tutorial",
+  "th": "บทเรียน Morlam language"
+ },
+ "復原": {
+  "en": "Undo",
+  "th": "เลิกทำ"
+ },
+ "■ 停": {
+  "th": "■ หยุด",
+  "en": "■ Stop"
+ },
+ "{0}：把 {1} 改成 {2}。": {
+  "th": "{0}: เปลี่ยน {1} เป็น {2}",
+  "en": "{0}: change {1} to {2}."
+ },
+ "拍": {
+  "th": "จังหวะ",
+  "en": "beat"
+ },
+ "小節": {
+  "th": "ห้อง",
+  "en": "bar"
+ },
+ "更多歌": {
+  "th": "ฟังเพลงอื่น",
+  "en": "More songs"
+ },
+ "聽原本的聲音": {
+  "th": "ฟังเสียงเดิม",
+  "en": "Hear the original"
+ },
+ "{0}多了一個 {1} ，或是前面少了一個 {2} 。": {
+  "en": "{0} has one {1} too many, or a {2} is missing before it.",
+  "th": "{0}มี {1} เกินมาหนึ่งตัว หรือไม่ก็ขาด {2} ข้างหน้า"
+ },
+ "搜尋，例如 kick 或和弦": {
+  "en": "Search, e.g. kick or chord",
+  "th": "ค้นหา เช่น kick หรือคอร์ด"
+ },
+ "搜尋所有課程": {
+  "en": "Search all lessons",
+  "th": "ค้นหาในทุกบท"
+ },
+ "「{1}」出現在 {0} 課中": {
+  "en": "“{1}” appears in {0} lessons",
+  "th": "พบ “{1}” ใน {0} บท"
+ },
+ "沒有找到「{0}」。請試試較短的關鍵字。": {
+  "en": "No results for “{0}”. Try a shorter word.",
+  "th": "ไม่พบ “{0}” ลองใช้คำที่สั้นลง"
+ },
+ "無法載入 {0}": {
+  "en": "Could not load {0}",
+  "th": "โหลด {0} ไม่สำเร็จ"
+ },
+ "無法播放": {
+  "en": "Cannot play",
+  "th": "เล่นไม่ได้"
+ },
+ "聲音載入失敗": {
+  "en": "Sound could not be loaded",
+  "th": "โหลดเสียงไม่สำเร็จ"
+ },
+ "樂器載入失敗。請檢查網路，再按一次播放。": {
+  "en": "The instruments could not be loaded. Check your connection, then press Play again.",
+  "th": "โหลดเครื่องดนตรีไม่สำเร็จ ตรวจสอบอินเทอร์เน็ต แล้วกดเล่นอีกครั้ง"
+ },
+ "這裡無法儲存檔案。可以全選並複製程式，再貼到 Morlam 軟體中。": {
+  "en": "Files cannot be saved from here. Select all the code, copy it, and paste it into the Morlam app instead.",
+  "th": "บันทึกไฟล์จากหน้านี้ไม่ได้ ให้เลือกโค้ดทั้งหมด คัดลอก แล้วนำไปวางในโปรแกรม Morlam แทน"
+ },
+ "已儲存為 my-song.morlam，可以用 Morlam 軟體開啟。": {
+  "en": "Saved as my-song.morlam. You can open it in the Morlam app.",
+  "th": "บันทึกเป็น my-song.morlam แล้ว เปิดด้วยโปรแกรม Morlam ได้"
+ },
+ "已停止。修改程式後，再按播放。": {
+  "en": "Stopped. Edit the code, then press Play again.",
+  "th": "หยุดแล้ว แก้โค้ด แล้วกดเล่นอีกครั้ง"
+ },
+ "{0}有一個全形空格，請換成一般空格。切換到英文輸入法，再輸入一次。": {
+  "en": "{0} has a full-width space. Switch to an English keyboard and type a normal space.",
+  "th": "{0}มีช่องว่างแบบเต็มความกว้าง เปลี่ยนแป้นพิมพ์เป็นภาษาอังกฤษ แล้วพิมพ์ช่องว่างธรรมดาแทน"
+ },
+ "{0}有一個全形的 {1} ，請換成半形的 {2} 。切換到英文輸入法，再輸入一次。": {
+  "en": "{0} has {1}, but Morlam needs {2}. Switch to an English keyboard and type it again.",
+  "th": "{0}มีเครื่องหมาย {1} แต่ Morlam ใช้ {2} เปลี่ยนแป้นพิมพ์เป็นภาษาอังกฤษ แล้วพิมพ์ใหม่"
+ },
+ "{0}的 {1} 尚未關閉，{2}就出現了 {3} 。": {
+  "en": "The {1} on {0} is still open when {3} appears on {2}.",
+  "th": "{1} ที่{0}ยังไม่ได้ปิด แต่พบ {3} ที่{2}แล้ว"
+ },
+ "{0}少了一個引號。引號 {1} 必須成對出現。": {
+  "en": "{0} is missing a quote. Every {1} needs a second {1} to close it.",
+  "th": "{0}ขาดเครื่องหมายคำพูดหนึ่งตัว {1} ต้องมาเป็นคู่เสมอ"
+ },
+ "有一個 ` 沒有關閉。歌詞前後各需要一個。": {
+  "en": "One ` is not closed. The lyrics need one before and one after.",
+  "th": "มี ` ตัวหนึ่งยังไม่ได้ปิด เนื้อเพลงต้องมี ` ทั้งข้างหน้าและข้างหลัง"
+ },
+ "{0}的 {1} 沒有關閉，少了一個 {2} 。": {
+  "en": "The {1} on {0} is not closed. Add a {2}.",
+  "th": "{1} ที่{0}ยังไม่ได้ปิด ขาด {2} หนึ่งตัว"
+ },
+ "{0}：{1} 後面需要括號，例如 {2}。": {
+  "en": "{0}: {1} needs parentheses after it, for example {2}.",
+  "th": "{0}: หลัง {1} ต้องมีวงเล็บ เช่น {2}"
+ },
+ "{0}：{1} 和 {2} 之間需要一個點，例如 {1}.{2}(…)。": {
+  "en": "{0}: put a dot between {1} and {2}, as in {1}.{2}(…).",
+  "th": "{0}: ระหว่าง {1} กับ {2} ต้องมีจุด เช่น {1}.{2}(…)"
+ },
+ "{0}：名稱不能以數字開頭。請將 {1} 改成以英文字母開頭。": {
+  "en": "{0}: a name cannot start with a number. Change {1} so that it starts with a letter.",
+  "th": "{0}: ชื่อขึ้นต้นด้วยตัวเลขไม่ได้ เปลี่ยน {1} ให้ขึ้นต้นด้วยตัวอักษรภาษาอังกฤษ"
+ },
+ "{0}：名稱後面需要冒號，例如 {1}: {2}": {
+  "en": "{0}: a name needs a colon after it, as in {1}: {2}",
+  "th": "{0}: หลังชื่อต้องมีเครื่องหมาย : เช่น {1}: {2}"
+ },
+ "{0}：兩個 section( ) 之間需要逗號。": {
+  "en": "{0}: put a comma between the two section( ) lines.",
+  "th": "{0}: ระหว่าง section( ) สองชุดต้องมีจุลภาค ( , )"
+ },
+ "{0}：行尾需要加上 ( )。": {
+  "en": "{0}: add ( ) at the end of the line.",
+  "th": "{0}: เติม ( ) ท้ายบรรทัด"
+ },
+ "{0}的行尾多了一個點。": {
+  "en": "{0} has an extra dot at the end.",
+  "th": "{0}มีจุดเกินมาท้ายบรรทัด"
+ },
+ "函式 {0} 中沒有 return，因此沒有內容可以播放。": {
+  "en": "The function {0} has no return, so there is nothing to play.",
+  "th": "ฟังก์ชัน {0} ไม่มี return จึงไม่มีอะไรให้เล่น"
+ },
+ "依照重音產生的草稿旋律：{0}": {
+  "en": "Draft tune based on the stressed syllables: {0}",
+  "th": "ทำนองร่างที่สร้างจากพยางค์เน้น: {0}"
+ },
+ "將這段旋律貼到 sing( ) 的第二組引號中，再逐步修改。": {
+  "en": "Paste it between the second pair of quotes in sing( ), then refine it.",
+  "th": "นำไปวางในเครื่องหมายคำพูดคู่ที่สองของ sing( ) แล้วค่อย ๆ ปรับ"
+ },
+ "目前沒有程式，請先寫一行。": {
+  "en": "There is no code yet. Write one line first.",
+  "th": "ยังไม่มีโค้ด เขียนอย่างน้อยหนึ่งบรรทัดก่อน"
+ },
+ "第一次播放需要載入樂器，請稍候……": {
+  "en": "Loading the instruments for the first time. One moment…",
+  "th": "กำลังโหลดเครื่องดนตรีสำหรับครั้งแรก โปรดรอสักครู่…"
+ },
+ "正在載入樂器……": {
+  "en": "Loading the instruments…",
+  "th": "กำลังโหลดเครื่องดนตรี…"
+ },
+ "正在播放。這裡以短音標示每個音節的位置。按「存檔」，再用 Morlam 桌面版開啟，即可聽到歌聲。": {
+  "en": "Playing. Short tones mark where each syllable lands. To hear the words sung, press “Save” and open the file in the Morlam desktop app.",
+  "th": "กำลังเล่น เสียงสั้น ๆ บอกตำแหน่งของแต่ละพยางค์ หากต้องการฟังเสียงร้อง กด “บันทึก” แล้วเปิดไฟล์ด้วย Morlam เวอร์ชันเดสก์ท็อป"
+ },
+ "正在播放。修改後再按一次播放，即可聽到新版本。": {
+  "en": "Playing. After an edit, press Play again to hear the new version.",
+  "th": "กำลังเล่น เมื่อแก้โค้ดแล้ว กดเล่นอีกครั้งเพื่อฟังเวอร์ชันใหม่"
+ },
+ "這段旋律：": {
+  "en": "Your tune: ",
+  "th": "ทำนองนี้: "
+ },
+ "請檢查英文說明中提到的那一行。": {
+  "en": "Check the line named in the message below.",
+  "th": "ตรวจดูบรรทัดที่ระบุในข้อความด้านล่าง"
+ },
+ "請檢查標示出來的那一行。": {
+  "en": "Check the highlighted line.",
+  "th": "ตรวจดูบรรทัดที่ไฮไลต์ไว้"
+ },
+ "已放入你寫的{0}。": {
+  "en": "Your {0} have been added.",
+  "th": "ใส่{0}ของคุณเรียบร้อยแล้ว"
+ },
+ "「從 0 開始」第 14 課的空白頁還沒有內容。請先在那裡寫四個小節，再回來按這個按鈕。": {
+  "en": "The blank page in lesson 14 of “Start from Zero” is still empty. Write four bars there first, then come back and press this button.",
+  "th": "หน้าว่างในบทที่ 14 ของ “เริ่มจากศูนย์” ยังไม่มีเนื้อหา เขียนสี่ห้องที่นั่นก่อน แล้วกลับมากดปุ่มนี้"
+ },
+ "可以放心修改，隨時能回到原本。按 Ctrl + Enter 也能播放。": {
+  "en": "Edit freely; you can always go back to the original. Ctrl + Enter also plays the code.",
+  "th": "แก้ไขได้ตามสบาย กลับเป็นแบบเดิมได้เสมอ กด Ctrl + Enter เพื่อเล่นได้เช่นกัน"
+ },
+ "可以放心修改，隨時能回到原本。點一下程式，再用下方的記號列輸入。": {
+  "en": "Edit freely; you can always go back to the original. Tap the code, then use the row of signs below.",
+  "th": "แก้ไขได้ตามสบาย กลับเป็นแบบเดิมได้เสมอ แตะที่โค้ด แล้วใช้แถวเครื่องหมายด้านล่าง"
+ },
+ "這個寫法已經更名，新的寫法見下方說明。": {
+  "en": "This command has been renamed. The new name is shown below.",
+  "th": "คำสั่งนี้เปลี่ยนชื่อแล้ว ดูชื่อใหม่ได้ด้านล่าง"
+ },
+ "找不到喇叭或耳機。請接上裝置，重新整理頁面後再試一次。": {
+  "en": "No speakers or headphones were found. Connect a device, reload the page and try again.",
+  "th": "ไม่พบลำโพงหรือหูฟัง เชื่อมต่ออุปกรณ์ โหลดหน้านี้ใหม่ แล้วลองอีกครั้ง"
+ },
+ "音節與音的數量不同，每個音節需要一個音。下方列出歌詞的音節切分，可以對照著數。": {
+  "en": "The number of syllables and notes does not match. Each syllable needs one note. The split into syllables is shown below, so you can count along.",
+  "th": "จำนวนพยางค์กับจำนวนโน้ตไม่เท่ากัน แต่ละพยางค์ต้องมีหนึ่งโน้ต ด้านล่างแสดงการแบ่งพยางค์ ลองนับเทียบดู"
+ },
+ "歌詞中不能使用數字，請寫成英文，例如 two。": {
+  "en": "Lyrics cannot contain numerals. Write numbers as words, such as two.",
+  "th": "เนื้อเพลงใช้ตัวเลขไม่ได้ ให้เขียนเป็นคำภาษาอังกฤษ เช่น two"
+ },
+ "歌詞中有無法唱出的記號。請只使用英文字母、逗號和句號。": {
+  "en": "The lyrics contain a sign that cannot be sung. Use only English letters, commas and periods.",
+  "th": "เนื้อเพลงมีเครื่องหมายที่ร้องออกเสียงไม่ได้ ใช้ได้เฉพาะตัวอักษรภาษาอังกฤษ จุลภาค และจุด"
+ },
+ "程式中不能使用中文字，請以英文命名。": {
+  "en": "Code cannot contain Chinese characters. Use English letters for names.",
+  "th": "โค้ดใช้ตัวอักษรจีนไม่ได้ ให้ตั้งชื่อเป็นภาษาอังกฤษ"
+ },
+ "這是打擊樂器，請用 .hit( )，不用 .play( )。": {
+  "en": "This is a percussion instrument. Use .hit( ) instead of .play( ).",
+  "th": "นี่คือเครื่องตี ให้ใช้ .hit( ) แทน .play( )"
+ },
+ "這是旋律樂器，請用 .play( )，不用 .hit( )。": {
+  "en": "This is a melody instrument. Use .play( ) instead of .hit( ).",
+  "th": "นี่คือเครื่องดนตรีทำนอง ให้ใช้ .play( ) แทน .hit( )"
+ },
+ "引號中有無法辨識的記號。休止寫 ~ ，打一下寫 x 。": {
+  "en": "There is an unknown sign between the quotes. Write x for a hit and ~ for a rest.",
+  "th": "มีเครื่องหมายที่ไม่รู้จักในเครื่องหมายคำพูด ตีหนึ่งครั้งเขียน x เว้นเงียบเขียน ~"
+ },
+ "引號中有無法辨識的記號。旋律樂器使用 1 2 3 4 5、~ 和 _ 。": {
+  "en": "There is an unknown sign between the quotes. Melody instruments use 1 2 3 4 5, ~ and _ .",
+  "th": "มีเครื่องหมายที่ไม่รู้จักในเครื่องหมายคำพูด เครื่องดนตรีทำนองใช้ 1 2 3 4 5, ~ และ _"
+ },
+ "有一個字無法辨識。請檢查拼字和大小寫。": {
+  "en": "One of the words is not recognized. Check the spelling and the capital letters.",
+  "th": "มีคำหนึ่งที่ไม่รู้จัก ตรวจดูตัวสะกดและตัวพิมพ์เล็กใหญ่"
+ },
+ "點後面的字無法辨識，請檢查拼字。": {
+  "en": "The word after the dot is not recognized. Check the spelling.",
+  "th": "ไม่รู้จักคำที่อยู่หลังจุด ตรวจดูตัวสะกด"
+ },
+ "沒有這個 lai。最常用的是 yai 和 sutsanaen。": {
+  "en": "There is no lai with this name. The most common ones are yai and sutsanaen.",
+  "th": "ไม่มีลายชื่อนี้ ลายที่ใช้บ่อยที่สุดคือ yai กับ sutsanaen"
+ },
+ "這個名稱還沒有定義。": {
+  "en": "This name has not been defined yet.",
+  "th": "ชื่อนี้ยังไม่ได้กำหนดไว้"
+ },
+ "可能少了括號、引號或逗號。請先檢查標示的那一行和它的上一行。": {
+  "en": "A parenthesis, quote or comma may be missing. Check the highlighted line and the one above it.",
+  "th": "อาจขาดวงเล็บ เครื่องหมายคำพูด หรือจุลภาค ตรวจดูบรรทัดที่ไฮไลต์ไว้และบรรทัดก่อนหน้า"
+ },
+ "結束在 1，也就是家，聽起來像一句回答。": {
+  "en": "It ends on 1, the home note, and sounds like an answer.",
+  "th": "จบที่ 1 ซึ่งเป็นบ้าน ฟังเหมือนคำตอบ"
+ },
+ "結束在 {0}，沒有回到家，聽起來像一個問句。": {
+  "en": "It ends on {0}, away from home, and sounds like a question.",
+  "th": "จบที่ {0} ยังไม่กลับถึงบ้าน ฟังเหมือนคำถาม"
+ },
+ "整段沒有換氣的地方。試著唱一遍，看看氣夠不夠。": {
+  "en": "There is no place to breathe. Try singing it once to see whether your breath lasts.",
+  "th": "ไม่มีจุดให้หายใจเลย ลองร้องดูสักรอบว่าลมหายใจพอหรือไม่"
+ },
+ "多數音程是跳進，比較難唱。多用相鄰的音，旋律會更好記。": {
+  "en": "Most moves are leaps, which are hard to sing. Using more neighboring notes makes a tune easier to remember.",
+  "th": "ส่วนใหญ่เป็นการกระโดดข้ามโน้ต จึงร้องยาก ใช้โน้ตที่อยู่ติดกันมากขึ้น ทำนองจะจำง่ายขึ้น"
+ },
+ "每一步都是相鄰的音，旋律流暢。": {
+  "en": "Every move goes to a neighboring note, so the tune flows.",
+  "th": "ทุกก้าวเป็นโน้ตที่อยู่ติดกัน ทำนองจึงลื่นไหล"
+ },
+ "多數是相鄰的音，旋律流暢。": {
+  "en": "Most moves go to a neighboring note, so the tune flows.",
+  "th": "ส่วนใหญ่เป็นโน้ตที่อยู่ติดกัน ทำนองจึงลื่นไหล"
+ },
+ "只有一次跳進，那裡最容易讓人記住。": {
+  "en": "There is just one leap, and that is the spot people will remember.",
+  "th": "มีการกระโดดเพียงครั้งเดียว และจุดนั้นคือจุดที่คนฟังจะจำได้"
+ },
+ "{0}全部落在兩拍之間，這就是反拍。": {
+  "en": "{0} always lands between two beats. This is the offbeat.",
+  "th": "{0}ลงตรงกลางระหว่างสองจังหวะทั้งหมด นี่คือจังหวะยก"
+ },
+ "所有樂器每一下都同時打，整齊而厚重。可以試著移開其中一種樂器。": {
+  "en": "Every hit lands together, which sounds tidy and heavy. Try moving one instrument away from the others.",
+  "th": "ทุกเครื่องตีพร้อมกันทุกครั้ง ฟังเป็นระเบียบและหนักแน่น ลองขยับเครื่องหนึ่งออกมา"
+ },
+ "沒有任何樂器同時打，彼此都留出了空間。": {
+  "en": "No two instruments hit at the same time. Each one leaves room for the others.",
+  "th": "ไม่มีเครื่องใดตีพร้อมกัน ทุกเครื่องเว้นที่ให้กัน"
+ },
+ "第一拍沒有聲音，開頭會顯得不穩。在第一拍加上一種樂器，就能穩住。": {
+  "en": "Nothing plays on beat one, so the start feels unsteady. Adding an instrument there will anchor it.",
+  "th": "จังหวะที่หนึ่งไม่มีเสียง ต้นห้องจึงฟังไม่มั่นคง เพิ่มเครื่องดนตรีหนึ่งชิ้นตรงนั้นแล้วจะนิ่งขึ้น"
+ },
+ "{0}：括號中的音需要加上引號，例如 {1}。": {
+  "en": "{0}: put the notes in the parentheses between quotes, as in {1}.",
+  "th": "{0}: โน้ตในวงเล็บต้องอยู่ในเครื่องหมายคำพูด เช่น {1}"
+ },
+ "已回到原本的程式。按「復原」可以取回剛才的修改。": {
+  "en": "The original code is back. Press “Undo” to recover your edits.",
+  "th": "กลับเป็นโค้ดเดิมแล้ว กด “เลิกทำ” เพื่อนำสิ่งที่แก้ไว้กลับมา"
+ },
+ "{0}：{1} 還沒有演奏內容，例如 {2}。": {
+  "en": "{0}: {1} has nothing to play yet. For example: {2}.",
+  "th": "{0}: {1} ยังไม่มีอะไรให้เล่น ตัวอย่างเช่น {2}"
+ },
+ "{0}：{1} 後面少了一個 ( ，例如 {2}。": {
+  "en": "{0}: {1} needs a ( after it, as in {2}.",
+  "th": "{0}: หลัง {1} ขาด ( หนึ่งตัว เช่น {2}"
+ },
+ "引號中沒有內容。打擊樂器寫 x，旋律樂器寫 1 2 3。": {
+  "en": "There is nothing between the quotes. Write x for percussion, or 1 2 3 for a melody instrument.",
+  "th": "ในเครื่องหมายคำพูดไม่มีเนื้อหา เครื่องตีเขียน x เครื่องดนตรีทำนองเขียน 1 2 3"
+ },
+ "速度必須大於 0。例如 setcpm(110/4) 是每分鐘 110 拍。": {
+  "en": "The tempo must be greater than 0. For example, setcpm(110/4) is 110 beats per minute.",
+  "th": "ความเร็วต้องมากกว่า 0 เช่น setcpm(110/4) คือ 110 จังหวะต่อนาที"
+ },
+ "樂器檔案較大，網路較慢時約需半分鐘。下載一次之後，下次播放會更快。": {
+  "en": "The instrument files are large and can take about half a minute on a slow connection. Next time will be faster.",
+  "th": "ไฟล์เครื่องดนตรีมีขนาดใหญ่ หากอินเทอร์เน็ตช้าอาจใช้เวลาราวครึ่งนาที ครั้งต่อไปจะเร็วขึ้น"
+ },
+ "顯示全部 {0} 行": {
+  "en": "Show all {0} lines",
+  "th": "แสดงทั้งหมด {0} บรรทัด"
+ },
+ "括號中需要引號，引號中寫演奏內容：打一下寫 x，音寫 1 2 3。": {
+  "en": "The parentheses need quotes with something to play between them: x for a hit, 1 2 3 for notes.",
+  "th": "ในวงเล็บต้องมีเครื่องหมายคำพูด และเขียนสิ่งที่จะเล่นไว้ข้างใน ตีหนึ่งครั้งเขียน x โน้ตเขียน 1 2 3"
+ },
+ "這一課載入失敗。請檢查網路，再試一次。": {
+  "en": "This lesson could not be loaded. Check your connection and try again.",
+  "th": "โหลดบทเรียนนี้ไม่สำเร็จ ตรวจสอบอินเทอร์เน็ต แล้วลองอีกครั้ง"
+ },
+ "目前播放的仍是上一個版本。": {
+  "en": "The previous version is still playing.",
+  "th": "เสียงที่กำลังเล่นยังเป็นเวอร์ชันก่อนหน้า"
+ },
+ "{0}：{1} 後面要用 ( )，不用 [ ]。": {
+  "en": "{0}: use ( ) after {1} instead of [ ].",
+  "th": "{0}: หลัง {1} ให้ใช้ ( ) แทน [ ]"
+ },
+ "{0}：前面需要寫出樂器名稱，例如 {1}。": {
+  "en": "{0}: write an instrument name first, as in {1}.",
+  "th": "{0}: ข้างหน้าต้องมีชื่อเครื่องดนตรี เช่น {1}"
+ },
+ "載入中……": {
+  "en": "Loading…",
+  "th": "กำลังโหลด…"
+ },
+ "音量過大。1 是一般音量，可以試試 .gain(.5)。": {
+  "en": "This is far too loud. Normal volume is 1. Try .gain(.5).",
+  "th": "เสียงดังเกินไป ความดังปกติคือ 1 ลองใช้ .gain(.5)"
+ },
+ "這裡的數字必須大於 0。": {
+  "en": "This number must be greater than 0.",
+  "th": "ตัวเลขนี้ต้องมากกว่า 0"
+ },
+ "目前全部是休止，因此沒有聲音。寫一個 x 或一個音，就能聽到。": {
+  "en": "This pattern is all rests, so there is no sound. Write an x or a note to hear something.",
+  "th": "ตอนนี้เป็นความเงียบทั้งหมด จึงไม่มีเสียง เขียน x หรือโน้ตสักตัวเพื่อให้ได้ยินเสียง"
+ },
+ "聲音載入失敗，請再按一次": {
+  "en": "Sound could not be loaded. Press again",
+  "th": "โหลดเสียงไม่สำเร็จ กดอีกครั้ง"
+ },
+ "沒有這個名稱的樂器或寫法。所有樂器都列在「聲音速查表」。": {
+  "en": "There is no instrument or command with this name. The “Sound cheat sheet” lists every instrument.",
+  "th": "ไม่มีเครื่องดนตรีหรือคำสั่งชื่อนี้ ดูเครื่องดนตรีทั้งหมดได้ใน “สรุปเสียง”"
+ },
+ "音符請寫數字 1 到 5，或音名 a 到 g。": {
+  "en": "Write notes as the numbers 1 to 5, or as the note names a to g.",
+  "th": "เขียนโน้ตเป็นตัวเลข 1 ถึง 5 หรือชื่อโน้ต a ถึง g"
+ },
+ "本課內容": {
+  "en": "In this lesson",
+  "th": "เนื้อหาในบทนี้"
+ },
+ "{0}：每種樂器各寫一行，並在前面加上名稱，例如 drum: 。": {
+  "en": "{0}: write each instrument on its own line, with a name in front, such as drum:",
+  "th": "{0}: เขียนเครื่องดนตรีแต่ละชิ้นแยกบรรทัด และใส่ชื่อไว้ข้างหน้า เช่น drum:"
+ },
+ "{0}：名稱 {1} 已經用過，因此只會播放這一行。請換一個名稱。": {
+  "en": "{0}: the name {1} is already in use, so only this line plays. Give it a different name.",
+  "th": "{0}: ชื่อ {1} ถูกใช้ไปแล้ว จึงเล่นเฉพาะบรรทัดนี้ ให้ตั้งชื่ออื่น"
+ },
+ "{0}：這一行沒有名稱，因此有樂器沒有發聲。請在每一行前面加上名稱，例如 drum: 。": {
+  "en": "{0}: this line has no name, so one instrument is silent. Put a name in front of every line, such as drum:",
+  "th": "{0}: บรรทัดนี้ไม่มีชื่อ จึงมีเครื่องดนตรีที่ไม่ดัง ใส่ชื่อไว้หน้าทุกบรรทัด เช่น drum:"
+ },
+ "{0}：{1} 寫在括號外，請移到引號中。": {
+  "en": "{0}: {1} is outside the parentheses. Move it between the quotes.",
+  "th": "{0}: {1} อยู่นอกวงเล็บ ให้ย้ายเข้าไปในเครื่องหมายคำพูด"
+ },
+ "兩段之間少了一個逗號。如果只需要一段，請刪除另一段。": {
+  "en": "A comma is missing between the two parts. If you need only one, delete the other.",
+  "th": "ระหว่างสองส่วนขาดจุลภาค หากต้องการเพียงส่วนเดียว ให้ลบอีกส่วนออก"
+ },
+ "數字從 1 開始，沒有 0。休止請寫 ~。": {
+  "en": "Numbers start at 1; there is no 0. Write ~ for a rest.",
+  "th": "ตัวเลขเริ่มที่ 1 ไม่มี 0 เว้นเงียบให้เขียน ~"
+ },
+ "Morlam 的原句": {
+  "en": "Original message",
+  "th": "ข้อความต้นฉบับ"
+ },
+ "這是修改過的版本。按「回到原本」可以重新開始。": {
+  "en": "This is your edited version. Press “Reset” to start over.",
+  "th": "นี่คือเวอร์ชันที่แก้ไขไว้ กด “กลับเป็นแบบเดิม” เพื่อเริ่มใหม่"
+ },
+ "{0}：無法辨識 {1}。休止寫 ~ ，打一下寫 x 。": {
+  "en": "{0}: {1} is not recognized. Write x for a hit and ~ for a rest.",
+  "th": "{0}: ไม่รู้จัก {1} ตีหนึ่งครั้งเขียน x เว้นเงียบเขียน ~"
+ },
+ "{0}：無法辨識 {1}。旋律樂器使用 1 2 3 4 5、~ 和 _ 。": {
+  "en": "{0}: {1} is not recognized. Melody instruments use 1 2 3 4 5, ~ and _.",
+  "th": "{0}: ไม่รู้จัก {1} เครื่องดนตรีทำนองใช้ 1 2 3 4 5, ~ และ _"
+ },
+ "這裡有兩個連續的點，只需要一個。": {
+  "en": "There are two dots in a row. Only one is needed.",
+  "th": "มีจุดติดกันสองจุด ใช้เพียงจุดเดียว"
+ },
+ "這個括號中需要數字，不加引號，例如 .gain(.5) 。": {
+  "en": "These parentheses need a number without quotes, as in .gain(.5).",
+  "th": "ในวงเล็บนี้ต้องเป็นตัวเลข ไม่ใส่เครื่องหมายคำพูด เช่น .gain(.5)"
+ },
+ "{0}：無法辨識 {1}，請檢查拼字。": {
+  "en": "{0}: {1} is not recognized. Check the spelling.",
+  "th": "{0}: ไม่รู้จัก {1} ตรวจดูตัวสะกด"
+ },
+ "{0}：目前是泰文鍵盤。請切換到英文鍵盤再輸入一次，例如 {1}": {
+  "en": "{0}: the keyboard is set to Thai. Switch to English and type again, for example {1}",
+  "th": "{0}: แป้นพิมพ์ยังเป็นภาษาไทย เปลี่ยนเป็นภาษาอังกฤษแล้วพิมพ์ใหม่ เช่น {1}"
+ },
+ "{0}：程式中有中文字。請切換到英文輸入法再輸入一次。": {
+  "en": "{0}: the code contains Chinese characters. Switch to an English keyboard and type again.",
+  "th": "{0}: มีตัวอักษรจีนในโค้ด เปลี่ยนแป้นพิมพ์เป็นภาษาอังกฤษแล้วพิมพ์ใหม่"
+ }
+}

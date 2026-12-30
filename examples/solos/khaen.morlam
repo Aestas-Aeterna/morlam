@@ -1,0 +1,15 @@
+// khaen solo (lai yai)
+// The khaen is a bamboo free-reed mouth organ: one long breath, notes change by covering holes, so they connect,
+// and a drone keeps sounding underneath in the key of the lai. All of this is automatic.
+
+setcpm(112/4)
+lai('yai')              // lai yai: 1=A 2=C 3=D 4=E 5=G, 6 is the A an octave up
+
+const open  = '1 _ _ _  3 _ 2 1  5 _ _ 3  2 _ _ ~  '        // long notes to begin
+const walk  = '~ 1 2 3  5 5 6 5  3 _ 2 _  1 _ _ _  '        // short notes up and back
+const high  = '6 _ 5 3  5 _ 3 _  21 2 3 5  3 _ _ ~  '
+const close = '5 3 2 1  2 _ 3 _  1 _ _ _  _ _ ~ ~  '
+
+khaen.play(open + walk + high + close)
+
+// a clean melody without the drone: khaen.play(…).style({ drone: false })

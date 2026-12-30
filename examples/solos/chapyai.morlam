@@ -1,0 +1,10 @@
+// chap yai: big cymbals
+// The big cymbals mark accents and sections. They are loud, so they only play in a few places.
+
+setcpm(124/4)
+
+song(
+  section('every bar', 4, chapyai.groove('bar')),
+  section('phrase ends', 4, chapyai.groove('phrase')),
+  section('my own', 2, chapyai.hit('chae ~ ~ ~  ~ ~ chae chae')),  // "chae" is one crash
+)

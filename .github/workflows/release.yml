@@ -1,0 +1,22 @@
+# Builds the desktop app for Windows and Linux when a version tag is pushed (git tag v1.0.1 && git push --tags).
+# The files go into a draft release: nothing is public until you press Publish on github.com.
+name: Desktop app
+on:
+  push: { tags: ["v*"] }
+permissions: { contents: write }
+jobs:
+  build:
+    strategy: { matrix: { include: [{ os: windows-latest, target: win }, { os: ubuntu-latest, target: linux }] } }
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci && npm ci --prefix desktop
+      - run: npm run dist:${{ matrix.target }} --prefix desktop
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --draft --title "Morlam ${GITHUB_REF_NAME#v}" --notes-file .github/release-notes.md || true
+          [ -n "$(gh release view "$GITHUB_REF_NAME" --json body --jq .body)" ] || gh release edit "$GITHUB_REF_NAME" --notes-file .github/release-notes.md
+          gh release upload "$GITHUB_REF_NAME" desktop/release/Morlam-*.{exe,zip,AppImage,tar.gz} --clobber 2>/dev/null || for f in desktop/release/Morlam-*.exe desktop/release/Morlam-*.zip desktop/release/Morlam-*.AppImage desktop/release/Morlam-*.tar.gz; do [ -f "$f" ] && gh release upload "$GITHUB_REF_NAME" "$f" --clobber; done

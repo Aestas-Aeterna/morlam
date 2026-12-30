@@ -1,0 +1,14 @@
+// phin solo (lai sutsanaen)
+// The phin is a three-string plucked lute. This solo has long notes, short notes, rests and phrases;
+// hammer-ons, slides and open strings are chosen by the phin itself, you do not write them.
+
+setcpm(124/4)
+lai('sutsanaen')        // lai sutsanaen: 1=G 2=A 3=C 4=D 5=E, 6 is the G an octave up
+
+// one group = one beat: '5' one note, '33' two half-beat notes; _ hold, ~ rest (as in Strudel)
+const ask    = '5 _ 3 2  1 _ _ ~  2 3 5 6  5 _ _ _  '     // first phrase: down, then climb back
+const answer = '~ ~ 33 2  3 5 3 2  1 _ ~ 1  2 _ _ _  '    // the answer comes in after two beats
+const high   = '6 _ 5 3  5 6 7 _  6 5 3 2  3 _ _ ~  '     // up into the high range
+const close  = '11 2 3 5  3532 1 2 _  1 _ _ _  ~ ~ ~ ~  '  // ending: a fast run into a long note, then an empty bar
+
+phin.play(ask + answer + high + close)

@@ -1,0 +1,12 @@
+// klong: Isan long drum (klong hang)
+// "tum" is the low stroke in the middle of the head, "pa" is the slap, "ghost" is a soft tap between them.
+// Write the rhythm with the syllables; UPPERCASE is an accent.
+
+setcpm(124/4)
+
+song(
+  section('basic', 4, klong.groove('basic').fill(4)),  // a fill in bar 4, automatically
+  section('with ghost taps', 4, klong.groove('ghost')),
+  section('hae (procession)', 4, klong.groove('hae')),
+  section('my own', 4, klong.hit('tum ghost pa ~  tum tum pa ghost  ~ tum pa tum  TUM ghost pa pa')),
+)

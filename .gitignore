@@ -1,0 +1,8 @@
+node_modules/
+site/out/
+site/.kit/
+desktop/app-res/
+desktop/release/
+__pycache__/
+*.log
+.DS_Store

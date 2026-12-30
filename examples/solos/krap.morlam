@@ -1,0 +1,10 @@
+// krap: bamboo clappers
+// Two bamboo sticks struck together; a dry sound that colors the offbeats.
+
+setcpm(124/4)
+
+song(
+  section('offbeat', 4, krap.groove('offbeat')),
+  section('syncopated', 4, krap.groove('sync')),
+  section('my own', 2, krap.hit('krap ~ krap krap  ~ krap ~ krap')),
+)
